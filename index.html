@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Deals Board — Lawton · OKC · North Texas</title>
+<meta name="description" content="Distressed-property deal board: twice-daily sweep finds around Lawton, Oklahoma City and North Texas, plus the financing playbook.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>Property Deals Board</h1>
+  <p>Twice-daily sweep finds — Lawton &amp; Southwest Oklahoma · OKC Metro &amp; Southern Oklahoma · North Texas. Research only: verify any listing live before acting; prices and availability move.</p>
+</header>
+<nav class="tabs">
+  <a href="index.html" class="active">Deals Board</a>
+  <a href="financing.html">Financing — every option, every workaround</a>
+</nav>
+<main>
+  <div class="strip" id="changedStrip" hidden>
+    <h2>Changed in the latest sweep</h2>
+    <div id="changedBody"></div>
+  </div>
+
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search address, city, notes…" aria-label="Search deals">
+    <select id="area" aria-label="Filter by area">
+      <option value="">All areas</option>
+      <option value="lawton">Lawton &amp; SW Oklahoma</option>
+      <option value="okc">OKC Metro &amp; Southern Oklahoma</option>
+      <option value="ntx">North Texas</option>
+    </select>
+    <select id="source" aria-label="Filter by source"><option value="">All sources</option></select>
+    <select id="maxprice" aria-label="Filter by max price">
+      <option value="">Any price</option>
+      <option value="40000">Under $40k</option>
+      <option value="75000">Under $75k</option>
+      <option value="100000">Under $100k</option>
+      <option value="200000">Under $200k</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="spread">Sort: biggest spread</option>
+      <option value="priceAsc">Sort: price, low → high</option>
+      <option value="priceDesc">Sort: price, high → low</option>
+      <option value="sqft">Sort: lowest $/sqft</option>
+    </select>
+  </div>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>
+  <p><b>Standing caveats.</b> Auction opening bids are floors, not expected sale prices. Auction.com / Hubzu / Xome REO: cash-only, usually no interior access, buyer premiums on some platforms, "subject to seller acceptance" even after a winning bid. Texas tax sales: sold as-is for certified funds; former owners hold redemption rights (25% premium year 1 / 50% year 2; homestead/ag redemption runs 2 years) — price the redemption risk in, and re-verify parcels close to Jan 5 because they are often withdrawn. Several bid figures come from crawls 2–5 days old. Zillow pending flags lag MLS. No seller or agent is contacted and no offer is made from this board — every deal decision is Valentine's.</p>
+  <p id="updatedLine"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
