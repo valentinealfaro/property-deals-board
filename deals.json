@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21",
- "latestSweep": 9,
- "sweepLabel": "Sweep #9 \u2014 Mon Dec 21, 2026 (morning)",
+ "updated": "2026-12-22",
+ "latestSweep": 10,
+ "sweepLabel": "Sweep #10 \u2014 Tue Dec 22, 2026 (morning)",
  "deals": [
   {
    "id": "euclid-505",
@@ -2103,12 +2103,12 @@
    "address": "1511 NW Williams Ave",
    "city": "Lawton, OK 73507",
    "area": "lawton",
-   "price": 44900,
+   "price": 39999,
    "priceLabel": "Ask",
    "type": "House",
    "source": "MLS",
    "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
-   "priceDrop": "$10K price drop",
+   "priceDrop": "$15K price drop (was $44,900 when first tracked; live page flags $15K cumulative drop)",
    "notes": "Listing says well maintained \u2014 lightest rehab profile among this sweep's Lawton price cuts. $50/sqft."
   },
   {
@@ -2705,7 +2705,7 @@
    "address": "2411 SW C Ave",
    "city": "Lawton, OK 73505",
    "area": "lawton",
-   "price": 49900,
+   "price": 47500,
    "priceLabel": "Ask",
    "value": null,
    "valueLabel": "$62/sqft",
@@ -2722,14 +2722,15 @@
    "notes": "Add to your investment portfolio per listing. One of three available properties that can be sold as a package deal (with 2713 SW I Ave and one other).",
    "flags": [
     "Package deal"
-   ]
+   ],
+   "priceDrop": "$2K price drop (was $49,900)"
   },
   {
    "id": "i-2713-lawton",
    "address": "2713 SW I Ave",
    "city": "Lawton, OK 73505",
    "area": "lawton",
-   "price": 49900,
+   "price": 47500,
    "priceLabel": "Ask",
    "value": null,
    "valueLabel": "$53/sqft",
@@ -2747,7 +2748,8 @@
    "flags": [
     "Tenant-occupied",
     "Package deal"
-   ]
+   ],
+   "priceDrop": "$2K price drop (was $49,900)"
   },
   {
    "id": "29th-9-lawton",
@@ -3095,7 +3097,7 @@
    "address": "3013 Pioneer St",
    "city": "Oklahoma City, OK 73107",
    "area": "okc",
-   "price": 70000,
+   "price": 55000,
    "priceLabel": "Ask",
    "value": null,
    "valueLabel": "$45/sqft - cheapest OKC house per sqft this sweep",
@@ -3112,7 +3114,8 @@
    "flags": [
     "Verify address"
    ],
-   "sweep": 7
+   "sweep": 7,
+   "priceDrop": "$15K price drop (was $70,000)"
   },
   {
    "id": "12141-se-42nd-st-choctaw",
@@ -4395,6 +4398,173 @@
    "deadline": null,
    "sweep": 9,
    "notes": "7,405 sqft secluded lot, partially cleared, ready for a homesite per listing.",
+   "flags": []
+  },
+  {
+   "id": "columbia-1001-lawton",
+   "address": "1001 NW Columbia Ave",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": null,
+   "priceLabel": "Opening bid not published",
+   "value": 231600,
+   "valueLabel": "Zestimate $231,600 \u00b7 lender assumed it at $222,070 in foreclosure (Mar 2026)",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "ServiceLink Auction",
+   "url": "https://www.zillow.com/homedetails/1001-NW-Columbia-Ave-Lawton-OK-73507/49463708_zpid/",
+   "dom": "Listed by bank Aug 29, 2025",
+   "deadline": null,
+   "sweep": 10,
+   "notes": "ServiceLink auction. Bed/bath/sqft not in the crawl \u2014 pull the detail page before acting. Crawl 4 days old.",
+   "flags": [
+    "Opening bid not published",
+    "Verify detail page"
+   ]
+  },
+  {
+   "id": "rhodeisland-5009-okc",
+   "address": "5009 S Rhode Island Ave",
+   "city": "Oklahoma City, OK 73129",
+   "area": "okc",
+   "price": null,
+   "priceLabel": "Ask not published (pre-foreclosure)",
+   "value": 81700,
+   "valueLabel": "Zestimate $81,700 (range $65,000-$90,000) \u00b7 Rent Zestimate $876/mo",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "House (pre-foreclosure)",
+   "source": "Zillow",
+   "url": "https://www.zillow.com/homedetails/5009-S-Rhode-Island-Ave-Oklahoma-City-OK-73129/21894139_zpid/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 10,
+   "notes": "Pre-foreclosure/auction. Judicial foreclosure, lis pendens recorded Jun 9, 2026. Crawl 7 days old.",
+   "flags": [
+    "Pre-foreclosure",
+    "Judicial foreclosure"
+   ]
+  },
+  {
+   "id": "thousandoak-924-okc",
+   "address": "924 Thousand Oak Dr Dr",
+   "city": "Oklahoma City, OK 73127",
+   "area": "okc",
+   "price": 99000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 14431,
+   "yearBuilt": null,
+   "type": "Commercial land",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 10,
+   "priceDrop": "$38K price drop",
+   "notes": "Prime commercial land opportunity, ~0.33 acre in an established commercial zoning district, Thousand Oaks Drive area. Largest dollar cut this sweep.",
+   "flags": []
+  },
+  {
+   "id": "3510-12411-seminole",
+   "address": "12411 Ns 3510 Road",
+   "city": "Seminole, OK 74868",
+   "area": "okc",
+   "price": 37500,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "House + land (redevelopment)",
+   "source": "MLS (Vibe Realty)",
+   "url": "https://kellymakahununiu.viberealtyok.com/property/53-1255799-12411-ns-3510-road-seminole-OK-74868",
+   "dom": "Listed Oct 27, 2026",
+   "deadline": null,
+   "sweep": 10,
+   "notes": "Existing house is given no value and is being sold strictly as-is \u2014 ideal footprint for redevelopment per listing. Page crawled 28 days ago \u2014 verify still active.",
+   "flags": [
+    "As-is",
+    "House given no value",
+    "Verify still active"
+   ]
+  },
+  {
+   "id": "clay-707-wf",
+   "address": "707 Clay St",
+   "city": "Wichita Falls, TX 76306",
+   "area": "ntx",
+   "price": 60000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land (1.01 acres)",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 10,
+   "notes": "1-acre replatted parcel with approved final plat; sale includes new survey, all current plans, and site plan renderings.",
+   "flags": [
+    "Plans included"
+   ]
+  },
+  {
+   "id": "hirschi-1023-wf",
+   "address": "1023 Hirschi Ln",
+   "city": "Wichita Falls, TX 76306",
+   "area": "ntx",
+   "price": 16000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 9539,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 10,
+   "notes": "Great-sized residential lot, almost a quarter acre, 2-minute walk from Hirschi Middle School, ready for a new home.",
+   "flags": []
+  },
+  {
+   "id": "chance-900-wf",
+   "address": "900 Chance St",
+   "city": "Wichita Falls, TX 76301",
+   "area": "ntx",
+   "price": 15000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 5009,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 10,
+   "notes": "Build here \u2014 utilities available at the street. Cheapest lot this sweep.",
    "flags": []
   }
  ]
