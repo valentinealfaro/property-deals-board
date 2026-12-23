@@ -4,30 +4,8 @@ Public, read-only board for the twice-daily distressed-property sweeps
 (Lawton & SW Oklahoma · OKC Metro & Southern Oklahoma · North Texas),
 plus the financing playbook page. Built Dec 14, 2026.
 
-**Live site:** intended to deploy on Vercel from the GitHub repo
-`valentinealfaro/property-deals-board` (auto-deploy on push to `main`).
-
-> **Deployment status (Dec 14, 2026):** the site is complete and verified
-> locally, but the final deploy step is blocked on account access — see
-> "Finishing the deploy" below. Once either unblock is done, updates work
-> exactly as described in "How an update is pushed".
-
-## Finishing the deploy (one-time, pick ONE)
-
-- **Option A — Vercel dashboard (fastest):** create the empty GitHub repo
-  `valentinealfaro/property-deals-board` in the GitHub UI, let the agent
-  push these files to it, then in the Vercel dashboard choose
-  "Add New → Project → Import" that repo (framework preset: Other /
-  no build command; output directory: project root). Every later push to
-  `main` auto-deploys. (The GitHub connector's integration token cannot
-  create repos — `POST /user/repos` returns 403 "Resource not
-  accessible by integration" — and the Vercel connector cannot deploy
-  until team access is authorized for it, which is Option B.)
-- **Option B — authorize the Vercel connector:** approve team access for
-  the Vercel connector (team `team_2UuD3qrufMv9C5133nV6I1tD`, account
-  info@vcvservices.com). After that, the agent can create the
-  `property-deals-board` project and deploy these files directly with
-  `create_deployment`, and re-deploy on every data update.
+**Live site:** https://property-deals-board.vercel.app — deployed on Vercel from
+this repo; every push to `main` auto-deploys (live in about a minute).
 
 ## Pages
 
@@ -38,6 +16,7 @@ plus the financing playbook page. Built Dec 14, 2026.
   cash needed, hurdles and fixes. Static HTML — edit it directly when the
   research files change.
 - `styles.css`, `app.js` — shared styling and board logic.
+- `deadline.js` — past-deadline detection. Tests: `node --test tests/*.test.js`.
 - `deals.json` — **the single data file for the board.** This is the only
   file the sweep updates ever need to touch.
 - `build-deals.py` — the script that generated the initial `deals.json`
@@ -59,11 +38,22 @@ After each sweep, the sweep agent updates **only `deals.json`**:
 4. Run `python3 validate-deals.py` — it must pass (valid JSON, unique ids,
    required fields, known areas).
 5. Commit and push to `main` (via the GitHub connector's `push_files` on
-   repo `valentinealfaro/property-deals-board`, branch `main`). With
-   Option A above, Vercel auto-deploys and the new board is live in about
-   a minute. With Option B, follow the push with a `create_deployment`
-   call for the `property-deals-board` project. Nothing else needs to
-   change — no page code, no rebuild step.
+   repo `valentinealfaro/property-deals-board`, branch `main`). Vercel
+   auto-deploys. Nothing else needs to change — no page code, no rebuild step.
+   (Direct sweep commits to `main` are an owner-approved exception; all
+   code/page changes go through an `agent/*` branch and a Draft PR.)
+
+### Expired auctions
+
+The board hides deals whose auction/sale deadline has already passed (a
+"Show past-deadline auctions" checkbox brings them back, marked
+"Deadline passed"). Nothing is deleted from `deals.json`. `deadline.js`
+reads the free-text `deadline` conservatively: it only treats a deal as
+passed when an **end** date is unambiguous ("Auction Dec 15–17", "Ends Dec 16",
+"Tax sale Jan 5, 2027"). Start-only text ("starts Dec 19", "started Dec 1")
+and vague text ("early January") are never hidden. To be exact, a sweep may
+add an optional `deadlineDate` (`YYYY-MM-DD`, the last day of the
+sale/auction), which overrides the text.
 
 ### deals.json schema (one object per deal)
 
@@ -83,6 +73,7 @@ After each sweep, the sweep agent updates **only `deals.json`**:
 | `url` | string \| null | listing link, byte-for-byte from the sweep source |
 | `dom` | string \| null | days-on-market note as written in the sweep |
 | `deadline` | string \| null | auction/sale deadline if any |
+| `deadlineDate` | string (optional) | `YYYY-MM-DD` last day of the sale/auction; overrides parsing of `deadline` |
 | `priceDrop` | string (optional) | e.g. `"$10K price drop"` |
 | `notes` | string | the deal notes, faithful to the sweep source |
 | `flags` | string[] | caveats: liens, litigation, pending, stale, cash-only… |

@@ -44,6 +44,7 @@
       <option value="priceDesc">Sort: price, high → low</option>
       <option value="sqft">Sort: lowest $/sqft</option>
     </select>
+    <label class="toggle"><input type="checkbox" id="showPassed"> Show past-deadline auctions</label>
   </div>
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
@@ -52,6 +53,7 @@
   <p><b>Standing caveats.</b> Auction opening bids are floors, not expected sale prices. Auction.com / Hubzu / Xome REO: cash-only, usually no interior access, buyer premiums on some platforms, "subject to seller acceptance" even after a winning bid. Texas tax sales: sold as-is for certified funds; former owners hold redemption rights (25% premium year 1 / 50% year 2; homestead/ag redemption runs 2 years) — price the redemption risk in, and re-verify parcels close to Jan 5 because they are often withdrawn. Several bid figures come from crawls 2–5 days old. Zillow pending flags lag MLS. No seller or agent is contacted and no offer is made from this board — every deal decision is Valentine's.</p>
   <p id="updatedLine"></p>
 </footer>
+<script src="deadline.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
