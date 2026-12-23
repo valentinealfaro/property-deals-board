@@ -38,7 +38,9 @@ main{max-width:1060px;margin:0 auto;padding:14px 14px 40px}
 .value b{color:var(--pine2)}
 .meta{font-size:14px;color:var(--muted)}
 .deadline{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:6px 9px;font-size:14px;font-weight:600}
+.deadline.passed{background:#efece4;color:var(--muted);font-weight:500;text-decoration:none}
 .drop{color:var(--drop);font-weight:600;font-size:14px}
+.controls .toggle{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);padding:0 4px}
 .notes{font-size:14px}
 .flags{display:flex;flex-wrap:wrap;gap:6px}
 .flag{background:#f3ecd9;border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:12.5px;color:#5c5340}

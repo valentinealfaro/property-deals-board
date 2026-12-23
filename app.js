@@ -8,6 +8,16 @@ const WARN_FLAGS = ["Cash only","Foreclosure litigation pending","Eviction on ho
 
 let DEALS = [];
 let LATEST = 2;
+let UPDATED = null; // deals.json "updated" — anchors year inference for deadline text
+
+// "passed" | "upcoming" | "unknown". If deadline.js failed to load, nothing is treated as passed
+// (the board falls back to its original behaviour).
+function deadlineStatus(d){
+  return (window.DeadlineStatus && typeof window.DeadlineStatus.deadlineStatus === "function")
+    ? window.DeadlineStatus.deadlineStatus(d, UPDATED) : "unknown";
+}
+const isPassed = d => deadlineStatus(d) === "passed";
+const showPassed = () => { const el = $("showPassed"); return !!(el && el.checked); };
 
 const $ = id => document.getElementById(id);
 const money = n => n == null ? null : "$" + n.toLocaleString("en-US");
@@ -36,7 +46,9 @@ function card(d){
     <div class="price">${priceTxt}<small>${d.priceLabel||""}</small></div>
     ${d.valueLabel ? `<div class="value">Value: <b>${d.valueLabel}</b>${sp ? ` — spread ≈ <b>${money(sp)}</b>` : ""}</div>` : ""}
     ${meta.length ? `<div class="meta">${meta.join(" · ")}</div>` : ""}
-    ${d.deadline ? `<div class="deadline">⏰ ${d.deadline}</div>` : ""}
+    ${d.deadline ? (isPassed(d)
+        ? `<div class="deadline passed">Deadline passed — ${d.deadline}. Verify for a relist before acting.</div>`
+        : `<div class="deadline">⏰ ${d.deadline}</div>`) : ""}
     ${d.priceDrop ? `<div class="drop">▼ ${d.priceDrop}</div>` : ""}
     <div class="notes">${d.notes||""}</div>
     ${flags ? `<div class="flags">${flags}</div>` : ""}
@@ -49,6 +61,8 @@ function render(){
   const area = $("area").value, src = $("source").value;
   const maxp = $("maxprice").value ? +$("maxprice").value : null;
   const sort = $("sort").value;
+  const hidePassed = !showPassed();
+  let hiddenPassed = 0;
   let list = DEALS.filter(d => {
     if (area && d.area !== area) return false;
     if (src && d.source !== src) return false;
@@ -57,6 +71,8 @@ function render(){
       const hay = (d.address+" "+d.city+" "+(d.notes||"")+" "+(d.type||"")+" "+(d.flags||[]).join(" ")).toLowerCase();
       if (!hay.includes(q)) return false;
     }
+    // last, so the "hidden" note only counts auctions the other filters would have shown
+    if (hidePassed && isPassed(d)) { hiddenPassed++; return false; }
     return true;
   });
   list.sort((a,b) => {
@@ -68,12 +84,13 @@ function render(){
   const grid = $("grid");
   grid.innerHTML = "";
   list.forEach(d => grid.appendChild(card(d)));
-  $("count").textContent = list.length + " of " + DEALS.length + " properties shown";
+  $("count").textContent = list.length + " of " + DEALS.length + " properties shown" +
+    (hiddenPassed ? " · " + hiddenPassed + " past-deadline auction" + (hiddenPassed === 1 ? "" : "s") + " hidden" : "");
 }
 
 function renderChanged(data){
-  const fresh = DEALS.filter(d => d.sweep === LATEST);
-  const drops = DEALS.filter(d => d.priceDrop);
+  const fresh = DEALS.filter(d => d.sweep === LATEST && !isPassed(d));
+  const drops = DEALS.filter(d => d.priceDrop && !isPassed(d));
   if (!fresh.length && !drops.length) return;
   let html = "";
   if (fresh.length){
@@ -91,6 +108,7 @@ function renderChanged(data){
 fetch("deals.json").then(r => r.json()).then(data => {
   DEALS = data.deals || [];
   LATEST = data.latestSweep || LATEST;
+  UPDATED = data.updated || null;
   const sources = [...new Set(DEALS.map(d => d.source))].sort();
   sources.forEach(s => { const o = document.createElement("option"); o.value = s; o.textContent = s; $("source").appendChild(o); });
   $("updatedLine").textContent = "Board data updated " + (data.updated || "") + " · " + DEALS.length + " properties tracked.";
@@ -98,7 +116,8 @@ fetch("deals.json").then(r => r.json()).then(data => {
   render();
 }).catch(() => { $("count").textContent = "Could not load deals.json"; });
 
-["q","area","source","maxprice","sort"].forEach(id => {
+["q","area","source","maxprice","sort","showPassed"].forEach(id => {
+  if (!$(id)) return;
   $(id).addEventListener("input", render);
   $(id).addEventListener("change", render);
 });
