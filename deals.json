@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29",
- "latestSweep": 16,
- "sweepLabel": "Sweep #16 \u2014 Tue Dec 29, 2026 (morning)",
+ "updated": "2026-12-30",
+ "latestSweep": 17,
+ "sweepLabel": "Sweep #17 \u2014 Wed Dec 30, 2026 (morning)",
  "deals": [
   {
    "id": "euclid-505",
@@ -1056,7 +1056,7 @@
    "address": "1658 Keeler Ave",
    "city": "Wichita Falls, TX 76301",
    "area": "ntx",
-   "price": 60000,
+   "price": 45000,
    "priceLabel": "Ask",
    "value": null,
    "valueLabel": null,
@@ -1070,11 +1070,12 @@
    "dom": "Listed Oct 9 (~66 days)",
    "deadline": null,
    "sweep": 1,
-   "notes": "$38/sqft. 'Investor special\u2026 needs a complete remodel\u2026 AS IS, WHERE IS.'",
+   "notes": "$28/sqft after the drop. 'Investor special\u2026 needs a complete remodel\u2026 AS IS, WHERE IS.'",
    "flags": [
     "Complete remodel",
     "As-is"
-   ]
+   ],
+   "priceDrop": "$15K price drop"
   },
   {
    "id": "fortworth-1001-wf",
@@ -5735,6 +5736,101 @@
    "notes": "~1,196 sqft ($66/sqft) on a 5,776 sqft lot. Marketed to investors / as a renovation project. Bed/bath not shown on the detail page \u2014 pull before acting. Detail page crawled Dec 29, 2026.",
    "flags": [],
    "sweep": 16
+  },
+  {
+   "id": "118th-ter-2125-okc",
+   "address": "2125 NW 118th Ter",
+   "city": "Oklahoma City, OK 73120",
+   "area": "okc",
+   "price": null,
+   "priceLabel": "Opening bid not published",
+   "value": 177800,
+   "valueLabel": "Zestimate $177,800 (range $169\u2013187k); tax assessed $141,000; Rent Zestimate $1,739/mo",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Auction.com",
+   "url": "https://www.zillow.com/homedetails/2125-NW-118th-Ter-Oklahoma-City-OK-73120/21898489_zpid/",
+   "dom": "Listed Nov 4, 2026 (52 days on Zillow)",
+   "deadline": "Auction started Dec 29, 2026",
+   "notes": "Bank-owned auction. Bed/bath/sqft not published in the crawl \u2014 check Auction.com for the opening floor before valuing the spread. Zillow page crawled Dec 26.",
+   "flags": [
+    "Opening bid not published",
+    "Crawl Dec 26"
+   ],
+   "sweep": 17
+  },
+  {
+   "id": "park-1104-duncan",
+   "address": "1104 W Park Ave",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 90000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1718,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "priceDrop": "$3K price drop",
+   "notes": "$52/sqft \u2014 biggest Duncan house per dollar on the Dec 30 live page; freshly updated porch per listing.",
+   "flags": [],
+   "sweep": 17
+  },
+  {
+   "id": "oak-2008-duncan",
+   "address": "2008 W Oak Ave",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 84999,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1178,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Contract for Deed or Rent to Own option per listing \u2014 seller-financing angle is the signal, terms not stated. Bonus room, hardwood throughout, fenced backyard, carport.",
+   "flags": [
+    "Seller financing offered"
+   ],
+   "sweep": 17
+  },
+  {
+   "id": "parkview-1918-duncan",
+   "address": "1918 W Parkview Ave",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 99900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1089,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "priceDrop": "$8K price drop",
+   "notes": "$92/sqft. Updated bathroom and kitchen storage, 1-car attached garage, central Duncan. Price drop is the only signal \u2014 verify condition.",
+   "flags": [],
+   "sweep": 17
   }
  ]
 }
