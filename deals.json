@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31",
- "latestSweep": 18,
- "sweepLabel": "Sweep #18 \u2014 Thu Dec 31, 2026 (morning)",
+ "updated": "2027-01-02",
+ "latestSweep": 20,
+ "sweepLabel": "Sweep #20 — Sat Jan 2, 2027 (morning)",
  "deals": [
   {
    "id": "euclid-505",
@@ -11,7 +11,7 @@
    "price": 30000,
    "priceLabel": "Ask (bank-owned auction)",
    "value": 99700,
-   "valueLabel": "Zestimate $99,700 (range $78\u2013122k)",
+   "valueLabel": "Zestimate $99,700 (range $78–122k)",
    "beds": 3,
    "baths": 2,
    "sqft": 1088,
@@ -57,9 +57,9 @@
    "city": "Duncan, OK 73533",
    "area": "lawton",
    "price": null,
-   "priceLabel": "$1 opening shown (nominal teaser \u2014 reserve applies)",
+   "priceLabel": "$1 opening shown (nominal teaser — reserve applies)",
    "value": 67000,
-   "valueLabel": "Zestimate $67,000 \u00b7 tax assessed $75,759",
+   "valueLabel": "Zestimate $67,000 · tax assessed $75,759",
    "beds": 2,
    "baths": 1,
    "sqft": 1075,
@@ -68,9 +68,9 @@
    "source": "Auction.com",
    "url": "https://www.auction.com/details/303-e-chestnut-ave-duncan-ok-2269709",
    "dom": null,
-   "deadline": "Auction Dec 15\u201317",
+   "deadline": "Auction Dec 15–17",
    "sweep": 1,
-   "notes": "Bank-owned, vacant, as-is. Lender took it back at $51,856 (Oct 2026). Recycled through multiple auction rounds \u2014 older pages showed $35k opening / $60k current bid. Seller may counter-bid.",
+   "notes": "Bank-owned, vacant, as-is. Lender took it back at $51,856 (Oct 2026). Recycled through multiple auction rounds — older pages showed $35k opening / $60k current bid. Seller may counter-bid.",
    "flags": [
     "Reserve applies",
     "As-is"
@@ -95,7 +95,7 @@
    "dom": "101 days on market",
    "deadline": null,
    "sweep": 1,
-   "notes": "Investor special. $20/sqft \u2014 lowest $/sqft on an improved house in the sweep. Full remodel needed.",
+   "notes": "Investor special. $20/sqft — lowest $/sqft on an improved house in the sweep. Full remodel needed.",
    "flags": [
     "Full remodel"
    ]
@@ -119,7 +119,7 @@
    "dom": "283 days on market",
    "deadline": null,
    "sweep": 1,
-   "notes": "Cheapest house in the sweep. 0.22-ac wooded lot, same family since built. 'Significant updating' needed. Bed count conflicts between sources (studio vs 2bd) \u2014 verify.",
+   "notes": "Cheapest house in the sweep. 0.22-ac wooded lot, same family since built. 'Significant updating' needed. Bed count conflicts between sources (studio vs 2bd) — verify.",
    "flags": [
     "Verify bed count"
    ]
@@ -144,7 +144,7 @@
    "deadline": null,
    "sweep": 1,
    "priceDrop": "Cut $15,000 from $99,900 (Nov 10)",
-   "notes": "Manufactured home on THREE city lots (lots 13\u201315 Block 28), as-is. $77/sqft. Value is the land package in a growing market.",
+   "notes": "Manufactured home on THREE city lots (lots 13–15 Block 28), as-is. $77/sqft. Value is the land package in a growing market.",
    "flags": [
     "As-is"
    ]
@@ -195,7 +195,7 @@
    "deadline": null,
    "sweep": 1,
    "priceDrop": "Cut $5,400 from $69,900 (Nov 20)",
-   "notes": "Two detached 2bd/1ba houses (~600\u2013650 sqft each) plus a large empty lot pitched for a third home/duplex. ~$32k per house plus a buildable lot. One house updated (paint, LVP, bath fixtures); second is a makeover project.",
+   "notes": "Two detached 2bd/1ba houses (~600–650 sqft each) plus a large empty lot pitched for a third home/duplex. ~$32k per house plus a buildable lot. One house updated (paint, LVP, bath fixtures); second is a makeover project.",
    "flags": []
   },
   {
@@ -218,7 +218,7 @@
    "deadline": null,
    "sweep": 1,
    "priceDrop": "Cut $9,250 from $46,750",
-   "notes": "Investor special, light rehab, 1-acre lot. Roof already replaced, attic insulation + tankless water heater done; listing says it 'doesn't need much work' \u2014 lowest rehab scope among the cheap Lawton houses. This is the worked-example deal on the Financing page.",
+   "notes": "Investor special, light rehab, 1-acre lot. Roof already replaced, attic insulation + tankless water heater done; listing says it 'doesn't need much work' — lowest rehab scope among the cheap Lawton houses. This is the worked-example deal on the Financing page.",
    "flags": [
     "Light rehab"
    ]
@@ -242,7 +242,7 @@
    "dom": "46 days on market",
    "deadline": null,
    "sweep": 1,
-   "notes": "Sold strictly AS IS, WHERE IS \u2014 no repairs, no concessions. $31/sqft.",
+   "notes": "Sold strictly AS IS, WHERE IS — no repairs, no concessions. $31/sqft.",
    "flags": [
     "Strict as-is"
    ]
@@ -253,7 +253,7 @@
    "city": "Altus, OK 73521",
    "area": "lawton",
    "price": 44500,
-   "priceLabel": "Ask \u2014 cash only",
+   "priceLabel": "Ask — cash only",
    "value": null,
    "valueLabel": null,
    "beds": 3,
@@ -280,7 +280,7 @@
    "price": 199500,
    "priceLabel": "Ask",
    "value": 246670,
-   "valueLabel": "Lender assumed it at $246,670 in the Sep 2026 foreclosure \u2014 list is $47,170 (19%) under that",
+   "valueLabel": "Lender assumed it at $246,670 in the Sep 2026 foreclosure — list is $47,170 (19%) under that",
    "beds": 4,
    "baths": 3,
    "sqft": 1800,
@@ -291,7 +291,7 @@
    "dom": "Listed Nov 20 (24 days)",
    "deadline": null,
    "sweep": 1,
-   "notes": "VA-acquired REO, good condition, nice neighborhood \u2014 cleanest REO condition in the sweep. May qualify for VA Vendee financing (see Financing page). $111/sqft.",
+   "notes": "VA-acquired REO, good condition, nice neighborhood — cleanest REO condition in the sweep. May qualify for VA Vendee financing (see Financing page). $111/sqft.",
    "flags": [
     "VA Vendee possible"
    ]
@@ -329,7 +329,7 @@
    "price": 599000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$4,717/acre \u2014 undercuts other large Lawton tracts ($6,000\u2013$7,500/acre)",
+   "valueLabel": "$4,717/acre — undercuts other large Lawton tracts ($6,000–$7,500/acre)",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -379,7 +379,7 @@
    "price": 25000,
    "priceLabel": "Opening bid",
    "value": null,
-   "valueLabel": "Bid activity reported $35k\u2013$65k",
+   "valueLabel": "Bid activity reported $35k–$65k",
    "beds": 2,
    "baths": 1,
    "sqft": 1054,
@@ -388,7 +388,7 @@
    "source": "Auction.com",
    "url": "https://www.auction.com/details/3720-nw-25th-st-oklahoma-city-ok-2175181",
    "dom": null,
-   "deadline": "Online auction Dec 15\u201317, 2026",
+   "deadline": "Online auction Dec 15–17, 2026",
    "sweep": 1,
    "notes": "Bank-owned. $24/sqft. Cash only, 5%/$2,500 earnest, no buyer premium. Vacant. Solar panels + possible solar lien.",
    "flags": [
@@ -404,7 +404,7 @@
    "price": 35000,
    "priceLabel": "Opening bid",
    "value": null,
-   "valueLabel": "Current bids reported ~$80\u201390k",
+   "valueLabel": "Current bids reported ~$80–90k",
    "beds": 3,
    "baths": 2.5,
    "sqft": 1564,
@@ -435,7 +435,7 @@
    "source": "Auction.com",
    "url": "https://www.auction.com/details/8008-nw-15th-st-oklahoma-city-ok-2272904",
    "dom": null,
-   "deadline": "Auction was Dec 12\u201314 \u2014 may have closed or missed reserve; watch for relist",
+   "deadline": "Auction was Dec 12–14 — may have closed or missed reserve; watch for relist",
    "sweep": 1,
    "notes": "Bank-owned. $82/sqft at crawl bid. Electrical condition unknown.",
    "flags": [
@@ -462,7 +462,7 @@
    "dom": "Listed Oct 22 (~53 days)",
    "deadline": null,
    "sweep": 1,
-   "notes": "Investor special \u2014 home has been damaged by fire, sold as-is. $55/sqft. Lot + shell play; needs full rehab budget check.",
+   "notes": "Investor special — home has been damaged by fire, sold as-is. $55/sqft. Lot + shell play; needs full rehab budget check.",
    "flags": [
     "Fire damage",
     "As-is"
@@ -535,8 +535,8 @@
    "dom": "Listed Aug 21 (~115 days)",
    "deadline": null,
    "sweep": 1,
-   "priceDrop": "Cut $109,900 \u2192 $104,900 \u2192 $99,900",
-   "notes": "Cheapest multi-family found \u2014 two doors under $100k. Sold strictly as-is.",
+   "priceDrop": "Cut $109,900 → $104,900 → $99,900",
+   "notes": "Cheapest multi-family found — two doors under $100k. Sold strictly as-is.",
    "flags": [
     "As-is"
    ]
@@ -549,7 +549,7 @@
    "price": 70000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "Tenant-occupied at $700/mo \u2014 claimed 12% gross yield at list",
+   "valueLabel": "Tenant-occupied at $700/mo — claimed 12% gross yield at list",
    "beds": 3,
    "baths": 1,
    "sqft": 600,
@@ -586,7 +586,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 1,
-   "notes": "$62/sqft, corner lot. Likely stale \u2014 Zillow shows Pending, 'highest and best due 10/20/2026.' Verify before spending time.",
+   "notes": "$62/sqft, corner lot. Likely stale — Zillow shows Pending, 'highest and best due 10/20/2026.' Verify before spending time.",
    "flags": [
     "Likely stale / pending",
     "Verify first"
@@ -611,7 +611,7 @@
    "dom": "Listed Oct 14 (~61 days)",
    "deadline": null,
    "sweep": 1,
-   "notes": "Investor/fixer. Major plumbing/sewer work needed under slab \u2014 seller has a repair estimate available for review.",
+   "notes": "Investor/fixer. Major plumbing/sewer work needed under slab — seller has a repair estimate available for review.",
    "flags": [
     "Slab plumbing/sewer work"
    ]
@@ -635,7 +635,7 @@
    "dom": "Listed Oct 12 (~63 days)",
    "deadline": null,
    "sweep": 1,
-   "priceDrop": "Cut $80,000 \u2192 $69,000 \u2192 $55,000 (\u221231%)",
+   "priceDrop": "Cut $80,000 → $69,000 → $55,000 (−31%)",
    "notes": "Motivated-seller pattern; Durant = I-35/Choctaw market. A seller-financing candidate (see Financing page).",
    "flags": [
     "Motivated seller"
@@ -661,7 +661,7 @@
    "deadline": null,
    "sweep": 1,
    "priceDrop": "$5,000 cut Dec 9",
-   "notes": "$39/sqft, 0.379 ac. Sewer repairs already done 2025/2026. No central heat/air, gas disconnected \u2014 that's the discount. Can close before Dec 31 per listing.",
+   "notes": "$39/sqft, 0.379 ac. Sewer repairs already done 2025/2026. No central heat/air, gas disconnected — that's the discount. Can close before Dec 31 per listing.",
    "flags": [
     "No central heat/air",
     "Gas disconnected"
@@ -723,7 +723,7 @@
    "price": 60000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "Comparable 10-ac tracts in the same search ran $10,500\u2013$13,600/acre",
+   "valueLabel": "Comparable 10-ac tracts in the same search ran $10,500–$13,600/acre",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -780,7 +780,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 1,
-   "notes": "$25/sqft \u2014 cheapest commercial $/sqft found. Downstairs newly remodeled (electric, HVAC, plumbing, cosmetics \u2014 move-in ready); upstairs is the value-add.",
+   "notes": "$25/sqft — cheapest commercial $/sqft found. Downstairs newly remodeled (electric, HVAC, plumbing, cosmetics — move-in ready); upstairs is the value-add.",
    "flags": []
   },
   {
@@ -826,7 +826,7 @@
    "sweep": 1,
    "notes": "Watch list. 1934 brick. Known mold, waiver required to enter, no HVAC listed.",
    "flags": [
-    "Mold \u2014 waiver required to enter",
+    "Mold — waiver required to enter",
     "No HVAC listed"
    ]
   },
@@ -838,7 +838,7 @@
    "price": null,
    "priceLabel": "Opening bid not yet published",
    "value": 157200,
-   "valueLabel": "Zestimate $157,200 \u00b7 tax assessed $108,969",
+   "valueLabel": "Zestimate $157,200 · tax assessed $108,969",
    "beds": 3,
    "baths": 2,
    "sqft": 1246,
@@ -869,7 +869,7 @@
    "source": "Auction.com",
    "url": "https://www.auction.com/details/782-ray-rd-wichita-falls-tx-2278781",
    "dom": null,
-   "deadline": "Auction Dec 15\u201317, 2026",
+   "deadline": "Auction Dec 15–17, 2026",
    "sweep": 1,
    "notes": "$42/sqft on 3.93 acres. Earlier round hit $175,000 with reserve not met.",
    "flags": [
@@ -898,7 +898,7 @@
    "dom": null,
    "deadline": "Tax sale Jan 5, 2027",
    "sweep": 1,
-   "notes": "Cause TX-25-01988. Texas redemption rights apply \u2014 see standing caveats.",
+   "notes": "Cause TX-25-01988. Texas redemption rights apply — see standing caveats.",
    "flags": [
     "TX redemption rights"
    ]
@@ -922,7 +922,7 @@
    "dom": null,
    "deadline": "Tax sale Jan 5, 2027",
    "sweep": 1,
-   "notes": "Cause TX-25-01891. Texas redemption rights apply \u2014 see standing caveats.",
+   "notes": "Cause TX-25-01891. Texas redemption rights apply — see standing caveats.",
    "flags": [
     "TX redemption rights"
    ]
@@ -946,7 +946,7 @@
    "dom": null,
    "deadline": "Tax sale Jan 5, 2027",
    "sweep": 1,
-   "notes": "Cause TX-25-01223. Texas redemption rights apply \u2014 see standing caveats.",
+   "notes": "Cause TX-25-01223. Texas redemption rights apply — see standing caveats.",
    "flags": [
     "TX redemption rights"
    ]
@@ -970,7 +970,7 @@
    "dom": null,
    "deadline": "Tax sale Jan 5, 2027",
    "sweep": 1,
-   "notes": "Cause TX-25-01149. Texas redemption rights apply \u2014 see standing caveats.",
+   "notes": "Cause TX-25-01149. Texas redemption rights apply — see standing caveats.",
    "flags": [
     "TX redemption rights"
    ]
@@ -994,7 +994,7 @@
    "dom": null,
    "deadline": "Tax sale Jan 5, 2027",
    "sweep": 1,
-   "notes": "Cause TX-23-01895. Texas redemption rights apply \u2014 see standing caveats.",
+   "notes": "Cause TX-23-01895. Texas redemption rights apply — see standing caveats.",
    "flags": [
     "TX redemption rights"
    ]
@@ -1007,7 +1007,7 @@
    "price": 85000,
    "priceLabel": "Opening bid",
    "value": 278714,
-   "valueLabel": "RealtyTrac carries it at $278,714 \u00b7 tax assessed $184,692",
+   "valueLabel": "RealtyTrac carries it at $278,714 · tax assessed $184,692",
    "beds": 4,
    "baths": 3.5,
    "sqft": 5117,
@@ -1016,7 +1016,7 @@
    "source": "Auction.com",
    "url": "https://www.auction.com/details/404-morningside-dr-wichita-falls-tx-2272665",
    "dom": null,
-   "deadline": "Auction window Dec 12\u201314 \u2014 ending today",
+   "deadline": "Auction window Dec 12–14 — ending today",
    "sweep": 1,
    "notes": "~$17/sqft. Cash only, no interior access, treat as occupied.",
    "flags": [
@@ -1070,7 +1070,7 @@
    "dom": "Listed Oct 9 (~66 days)",
    "deadline": null,
    "sweep": 1,
-   "notes": "$28/sqft after the drop. 'Investor special\u2026 needs a complete remodel\u2026 AS IS, WHERE IS.'",
+   "notes": "$28/sqft after the drop. 'Investor special… needs a complete remodel… AS IS, WHERE IS.'",
    "flags": [
     "Complete remodel",
     "As-is"
@@ -1120,9 +1120,9 @@
    "dom": null,
    "deadline": null,
    "sweep": 1,
-   "notes": "~$66/sqft. RealtyTrac also shows $76,963 for the same address \u2014 verify price.",
+   "notes": "~$66/sqft. RealtyTrac also shows $76,963 for the same address — verify price.",
    "flags": [
-    "Verify price \u2014 conflicting figures"
+    "Verify price — conflicting figures"
    ]
   },
   {
@@ -1182,7 +1182,7 @@
    "price": 315520,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$4,000/acre \u2014 bottom of the Wichita Falls-area range (in-town tracts $5,000\u2013$9,800/acre)",
+   "valueLabel": "$4,000/acre — bottom of the Wichita Falls-area range (in-town tracts $5,000–$9,800/acre)",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -1216,9 +1216,9 @@
    "dom": null,
    "deadline": null,
    "sweep": 1,
-   "notes": "Also spotted. Price conflicts between crawls ($119,900 vs $109,279) \u2014 figure shown is the latest in the watch file.",
+   "notes": "Also spotted. Price conflicts between crawls ($119,900 vs $109,279) — figure shown is the latest in the watch file.",
    "flags": [
-    "Verify price \u2014 conflicting crawls"
+    "Verify price — conflicting crawls"
    ]
   },
   {
@@ -1264,7 +1264,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 1,
-   "notes": "Also spotted. 'Investor special' 3bd/1ba brick, as-is/cash; marketed in investor Facebook groups Oct\u2013Nov; no fresh posting found, may be gone.",
+   "notes": "Also spotted. 'Investor special' 3bd/1ba brick, as-is/cash; marketed in investor Facebook groups Oct–Nov; no fresh posting found, may be gone.",
    "flags": [
     "May be gone",
     "As-is / cash"
@@ -1302,7 +1302,7 @@
    "price": null,
    "priceLabel": "Opening bid not published in what was readable",
    "value": 245000,
-   "valueLabel": "Zestimate $245,000 \u00b7 bank's foreclosure basis $162,870",
+   "valueLabel": "Zestimate $245,000 · bank's foreclosure basis $162,870",
    "beds": 4,
    "baths": 2,
    "sqft": 1806,
@@ -1335,7 +1335,7 @@
    "dom": "Listed 7/27/2026",
    "deadline": null,
    "sweep": 2,
-   "notes": "$17/sqft. AS-IS investor opportunity. Page crawled 2026-11-26 \u2014 verify still active.",
+   "notes": "$17/sqft. AS-IS investor opportunity. Page crawled 2026-11-26 — verify still active.",
    "flags": [
     "As-is",
     "Verify still active"
@@ -1383,7 +1383,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 2,
-   "priceDrop": "$53K price drop \u2014 largest cut in this check",
+   "priceDrop": "$53K price drop — largest cut in this check",
    "notes": "Flagged on the Homes.com under-$100k list.",
    "flags": []
   },
@@ -1395,7 +1395,7 @@
    "price": 30000,
    "priceLabel": "Ask",
    "value": 40600,
-   "valueLabel": "Zestimate $40,600 (26% above ask) \u00b7 Rent Zestimate $853/mo",
+   "valueLabel": "Zestimate $40,600 (26% above ask) · Rent Zestimate $853/mo",
    "beds": 2,
    "baths": 1,
    "sqft": 800,
@@ -1431,9 +1431,9 @@
    "deadline": null,
    "sweep": 2,
    "priceDrop": "$10K price drop",
-   "notes": "Investor special, both homes fire-damaged, huge corner lot \u2014 lot/rebuild math, not a light rehab.",
+   "notes": "Investor special, both homes fire-damaged, huge corner lot — lot/rebuild math, not a light rehab.",
    "flags": [
-    "Fire damage \u2014 both homes"
+    "Fire damage — both homes"
    ]
   },
   {
@@ -1490,7 +1490,7 @@
    "price": 68500,
    "priceLabel": "Ask",
    "value": 71442,
-   "valueLabel": "Tax assessed $71,442 \u00b7 Rent Zestimate $1,143/mo",
+   "valueLabel": "Tax assessed $71,442 · Rent Zestimate $1,143/mo",
    "beds": 4,
    "baths": 2,
    "sqft": 1500,
@@ -1525,7 +1525,7 @@
    "dom": "Listed 6/9/2026 (~188 days on market)",
    "deadline": null,
    "sweep": 2,
-   "notes": "$79/sqft. Investor special AS-IS. Page crawled 2026-11-21 \u2014 verify still active.",
+   "notes": "$79/sqft. Investor special AS-IS. Page crawled 2026-11-21 — verify still active.",
    "flags": [
     "As-is",
     "Verify still active"
@@ -1539,7 +1539,7 @@
    "price": null,
    "priceLabel": "Opening bid not published on Zillow page",
    "value": 134600,
-   "valueLabel": "Zestimate $134,600 (range $120,000-$149,000) \u00b7 tax assessed $114,673 \u00b7 Rent Zestimate $1,458/mo",
+   "valueLabel": "Zestimate $134,600 (range $120,000-$149,000) · tax assessed $114,673 · Rent Zestimate $1,458/mo",
    "beds": 2,
    "baths": 2,
    "sqft": 1610,
@@ -1564,7 +1564,7 @@
    "price": 65000,
    "priceLabel": "Ask",
    "value": 209223,
-   "valueLabel": "Redfin: median sale price in this area is $209,223 (222% higher than this home) \u00b7 Rent est. $996/mo",
+   "valueLabel": "Redfin: median sale price in this area is $209,223 (222% higher than this home) · Rent est. $996/mo",
    "beds": 2,
    "baths": 1,
    "sqft": 1134,
@@ -1736,7 +1736,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 220700,
-   "valueLabel": "Zestimate $220,700 (range $192,000-$236,000) \u00b7 tax assessed $203,340 \u00b7 Rent Zestimate $1,278/mo",
+   "valueLabel": "Zestimate $220,700 (range $192,000-$236,000) · tax assessed $203,340 · Rent Zestimate $1,278/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 1530,
@@ -1744,9 +1744,9 @@
    "type": "House + 2.88 acres",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/480-W-Osage-Rd-Duncan-OK-73533/84324481_zpid/",
-   "dom": "Listed Dec 14, 2026 \u2014 1 day on Zillow at Dec 16 crawl",
+   "dom": "Listed Dec 14, 2026 — 1 day on Zillow at Dec 16 crawl",
    "deadline": "Stephens County sheriff sale Jan 13, 2027, 10:00 AM (also Auction.com listing)",
-   "notes": "Foreclosure offered by Auction.com, which 'may sell below market value' per the listing. Auction detail: https://www.auction.com/details/480-w-osage-rd-duncan-ok-2279533 \u2014 opening bid not published on the Zillow page; check Auction.com for the bid and auction date. UPDATE Dec 20: Stephens County sheriff sale set Jan 13, 2027, 10:00 AM, Duncan (Case CJ-26-92, Lakeview Loan Servicing); appraised $160,000, cash with appraisement, subject to unpaid taxes/advancements. Notice: https://marketplace.duncanbanner.com/duncan-ok/public-notices/cj-26-92-published-in-the-dun/AC1E035C1db7e03488KhFs5CCABE",
+   "notes": "Foreclosure offered by Auction.com, which 'may sell below market value' per the listing. Auction detail: https://www.auction.com/details/480-w-osage-rd-duncan-ok-2279533 — opening bid not published on the Zillow page; check Auction.com for the bid and auction date. UPDATE Dec 20: Stephens County sheriff sale set Jan 13, 2027, 10:00 AM, Duncan (Case CJ-26-92, Lakeview Loan Servicing); appraised $160,000, cash with appraisement, subject to unpaid taxes/advancements. Notice: https://marketplace.duncanbanner.com/duncan-ok/public-notices/cj-26-92-published-in-the-dun/AC1E035C1db7e03488KhFs5CCABE",
    "flags": [
     "Opening bid not published",
     "Foreclosure auction",
@@ -1772,7 +1772,7 @@
    "url": "https://www.movoto.com/lawton-ok/807-sw-h-ave-lawton-ok-73501/pid_keqlugo5kh/",
    "dom": "Listed Dec 14, 2026",
    "deadline": null,
-   "notes": "Calling all investors and renovators \u2014 requires extensive repairs and updates throughout; full remodel / fix-and-flip / rental candidate. Sold strictly AS-IS, seller making no repairs. 1 garage space, 7,000 sqft lot.",
+   "notes": "Calling all investors and renovators — requires extensive repairs and updates throughout; full remodel / fix-and-flip / rental candidate. Sold strictly AS-IS, seller making no repairs. 1 garage space, 7,000 sqft lot.",
    "flags": [
     "As-is",
     "Extensive repairs"
@@ -1798,10 +1798,10 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$56K price drop",
-   "notes": "Largest dollar cut in this sweep. Garage conversion provides additional living area (not in recorded sqft). 2-car carport. Marketed as a renovate-and-customize opportunity. Homes.com crawls ~19-20 days old \u2014 verify still active at this price.",
+   "notes": "Largest dollar cut in this sweep. Garage conversion provides additional living area (not in recorded sqft). 2-car carport. Marketed as a renovate-and-customize opportunity. Homes.com crawls ~19-20 days old — verify still active at this price.",
    "flags": [
     "Garage conversion not permitted (per listing)",
-    "Verify still active \u2014 older crawl"
+    "Verify still active — older crawl"
    ],
    "sweep": 4
   },
@@ -1823,7 +1823,7 @@
    "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
    "dom": null,
    "deadline": null,
-   "notes": "Investor special \u2014 'has made the owner a lot of money over the years. Needs some work.' Discount for cash offers and quick close per listing.",
+   "notes": "Investor special — 'has made the owner a lot of money over the years. Needs some work.' Discount for cash offers and quick close per listing.",
    "flags": [
     "Cash discount offered"
    ],
@@ -1847,7 +1847,7 @@
    "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
    "dom": null,
    "deadline": null,
-   "notes": "FIXER UPPER \u2014 marketed to investors willing to do their own renovations; family room, kitchen area, plenty of yard. Note: the neighboring 1923 Old Windthorst Rd listing ($14,999) is PENDING per Redfin \u2014 do not confuse the two.",
+   "notes": "FIXER UPPER — marketed to investors willing to do their own renovations; family room, kitchen area, plenty of yard. Note: the neighboring 1923 Old Windthorst Rd listing ($14,999) is PENDING per Redfin — do not confuse the two.",
    "flags": [
     "Fixer upper"
    ],
@@ -1872,9 +1872,9 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$10K price drop",
-   "notes": "Investment opportunity close to Jones HS and elementary. Homes.com list crawl ~22 days old \u2014 verify still active.",
+   "notes": "Investment opportunity close to Jones HS and elementary. Homes.com list crawl ~22 days old — verify still active.",
    "flags": [
-    "Verify still active \u2014 older crawl"
+    "Verify still active — older crawl"
    ],
    "sweep": 4
   },
@@ -1883,10 +1883,10 @@
    "address": "2224 N Midwest Blvd",
    "city": "Oklahoma City, OK 73141",
    "area": "okc",
-   "price": 60000,
+   "price": 48000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$89/sqft",
+   "valueLabel": "$71/sqft",
    "beds": 2,
    "baths": 1,
    "sqft": 672,
@@ -1896,8 +1896,8 @@
    "url": "https://www.homes.com/oklahoma-county-ok/under-100k/p5/",
    "dom": null,
    "deadline": null,
-   "priceDrop": "$7K price drop",
-   "notes": "Investor special on a spacious tree-lined lot, covered front porch with wooden access ramp. Small house \u2014 the lot and price are the play.",
+   "priceDrop": "$12K drop from tracked $60,000 (Homes.com badge: $19K drop)",
+   "notes": "Investor special on a spacious tree-lined lot, covered front porch with wooden access ramp. Small house — the lot and price are the play. Cut to $48,000 by Jan 1, 2027.",
    "flags": [],
    "sweep": 4
   },
@@ -1920,7 +1920,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$5K price drop",
-   "notes": "Cheapest OKC find this sweep; the Homes.com list snippet carried no bed/bath/sqft detail \u2014 pull the detail page before acting.",
+   "notes": "Cheapest OKC find this sweep; the Homes.com list snippet carried no bed/bath/sqft detail — pull the detail page before acting.",
    "flags": [
     "Limited detail in source snippet"
    ],
@@ -1944,7 +1944,7 @@
    "url": "https://www.homes.com/wichita-county-tx/2-bedroom/",
    "dom": null,
    "deadline": null,
-   "notes": "'INVESTORS! Take in Electra's small-town charm' \u2014 2bd/1ba in Electra, ~25 min NW of Wichita Falls. Cheapest NTX find this sweep.",
+   "notes": "'INVESTORS! Take in Electra's small-town charm' — 2bd/1ba in Electra, ~25 min NW of Wichita Falls. Cheapest NTX find this sweep.",
    "flags": [],
    "sweep": 4
   },
@@ -1966,9 +1966,9 @@
    "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
    "dom": null,
    "deadline": null,
-   "notes": "Great investment opportunity in Lawton Heights \u2014 2bd/1ba, ~800 sqft on a spacious corner lot. Homes.com list crawl ~22 days old \u2014 verify still active.",
+   "notes": "Great investment opportunity in Lawton Heights — 2bd/1ba, ~800 sqft on a spacious corner lot. Homes.com list crawl ~22 days old — verify still active.",
    "flags": [
-    "Verify still active \u2014 older crawl"
+    "Verify still active — older crawl"
    ],
    "sweep": 4
   },
@@ -1993,7 +1993,7 @@
    "source": "MLS",
    "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
    "priceDrop": "$46K price drop",
-   "notes": "Largest dollar cut in Lawton this sweep (was $115,000). Just redone \u2014 Realtor owned. $69/sqft."
+   "notes": "Largest dollar cut in Lawton this sweep (was $115,000). Just redone — Realtor owned. $69/sqft."
   },
   {
    "beds": 2,
@@ -2110,7 +2110,7 @@
    "source": "MLS",
    "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
    "priceDrop": "$15K price drop (was $44,900 when first tracked; live page flags $15K cumulative drop)",
-   "notes": "Listing says well maintained \u2014 lightest rehab profile among this sweep's Lawton price cuts. $50/sqft."
+   "notes": "Listing says well maintained — lightest rehab profile among this sweep's Lawton price cuts. $50/sqft."
   },
   {
    "beds": 2,
@@ -2135,7 +2135,7 @@
    "source": "MLS",
    "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
    "priceDrop": "$10K price drop",
-   "notes": "Sold AS-IS. An older search snippet showed $65,000 \u2014 the live page on Dec 17 shows $55,000. $55/sqft."
+   "notes": "Sold AS-IS. An older search snippet showed $65,000 — the live page on Dec 17 shows $55,000. $55/sqft."
   },
   {
    "beds": 4,
@@ -2205,7 +2205,7 @@
    "type": "House",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/15677-S-County-Road-2074-Blair-OK-73526/86021642_zpid/",
-   "notes": "Bank-owned auction opportunity, ~15 min from Altus in Jackson County. Opening bid not shown in the crawl \u2014 check Auction.com for the floor before valuing the spread."
+   "notes": "Bank-owned auction opportunity, ~15 min from Altus in Jackson County. Opening bid not shown in the crawl — check Auction.com for the floor before valuing the spread."
   },
   {
    "beds": 2,
@@ -2213,7 +2213,7 @@
    "sqft": 1104,
    "yearBuilt": 1951,
    "value": 128900,
-   "valueLabel": "Zestimate $128,900 (range $108\u2013139k) \u00b7 tax assessed $105,551 \u00b7 Rent Zestimate $1,265/mo",
+   "valueLabel": "Zestimate $128,900 (range $108–139k) · tax assessed $105,551 · Rent Zestimate $1,265/mo",
    "dom": "Listed Dec 13, 2026",
    "deadline": null,
    "flags": [
@@ -2237,7 +2237,7 @@
    "sqft": 942,
    "yearBuilt": 1959,
    "value": 124400,
-   "valueLabel": "Zestimate $124,400 (range $98\u2013148k) \u00b7 tax assessed $77,089 \u00b7 Rent Zestimate $1,110/mo",
+   "valueLabel": "Zestimate $124,400 (range $98–148k) · tax assessed $77,089 · Rent Zestimate $1,110/mo",
    "dom": "Listed Dec 8, 2026",
    "deadline": null,
    "flags": [
@@ -2261,7 +2261,7 @@
    "sqft": 1593,
    "yearBuilt": 1965,
    "value": 167200,
-   "valueLabel": "Zestimate $167,200 (range $144\u2013181k) \u00b7 tax assessed $132,093 \u00b7 Rent Zestimate $1,811/mo",
+   "valueLabel": "Zestimate $167,200 (range $144–181k) · tax assessed $132,093 · Rent Zestimate $1,811/mo",
    "dom": "Listed Dec 13, 2026",
    "deadline": null,
    "flags": [
@@ -2285,7 +2285,7 @@
    "sqft": null,
    "yearBuilt": null,
    "value": 197500,
-   "valueLabel": "Zestimate $197,500 (range $174\u2013211k) \u00b7 tax assessed $149,703 \u00b7 Rent Zestimate $1,777/mo",
+   "valueLabel": "Zestimate $197,500 (range $174–211k) · tax assessed $149,703 · Rent Zestimate $1,777/mo",
    "dom": "Listed Dec 14, 2026",
    "deadline": null,
    "flags": [
@@ -2301,7 +2301,7 @@
    "type": "House",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/1613-Andover-Ct-Village-OK-73120/22020909_zpid/",
-   "notes": "Bank-owned auction opportunity \u2014 freshest OKC auction find this sweep. Bed/sqft detail not in the crawl; pull the detail page before acting. Opening bid not published."
+   "notes": "Bank-owned auction opportunity — freshest OKC auction find this sweep. Bed/sqft detail not in the crawl; pull the detail page before acting. Opening bid not published."
   },
   {
    "beds": null,
@@ -2335,7 +2335,7 @@
    "value": null,
    "valueLabel": null,
    "dom": null,
-   "deadline": "Auction Jan 16\u201320",
+   "deadline": "Auction Jan 16–20",
    "flags": [],
    "sweep": 5,
    "id": "woodard-1301-denison",
@@ -2371,7 +2371,7 @@
    "type": "Tax sale parcel",
    "source": "Tax sale (Linebarger)",
    "url": "https://lovemytexomahome.com/blog/texoma-distressed-investor-property-report-december-2026",
-   "notes": "Struck-off tax-sale parcel in the Linebarger-run online sale. Texas redemption rules apply \u2014 price that risk in. Via the Texoma report, gathered Dec 16, 2026."
+   "notes": "Struck-off tax-sale parcel in the Linebarger-run online sale. Texas redemption rules apply — price that risk in. Via the Texoma report, gathered Dec 16, 2026."
   },
   {
    "beds": null,
@@ -2395,7 +2395,7 @@
    "type": "Tax sale parcel",
    "source": "Tax sale (Linebarger)",
    "url": "https://lovemytexomahome.com/blog/texoma-distressed-investor-property-report-december-2026",
-   "notes": "Struck-off tax-sale parcel in the Linebarger-run online sale. Texas redemption rules apply \u2014 price that risk in. Via the Texoma report, gathered Dec 16, 2026."
+   "notes": "Struck-off tax-sale parcel in the Linebarger-run online sale. Texas redemption rules apply — price that risk in. Via the Texoma report, gathered Dec 16, 2026."
   },
   {
    "beds": null,
@@ -2451,7 +2451,7 @@
    "dom": "Listed Sep 6, 2025 (~467 days)",
    "deadline": null,
    "flags": [
-    "Stale crawl \u2014 verify"
+    "Stale crawl — verify"
    ],
    "sweep": 5,
    "id": "jalonick-307-wichita-falls",
@@ -2463,7 +2463,7 @@
    "type": "House",
    "source": "MLS",
    "url": "https://tess.homecharmrealty.com/property/67-82574596-307-jalonick-street-wichita-falls-TX-76301",
-   "notes": "INVESTOR FIXER UPPER with seller financing, on a 0.34-acre double lot. Longest DOM in any sweep so far. Detail page crawled Nov 10, 2026 \u2014 verify still active before acting. $46/sqft."
+   "notes": "INVESTOR FIXER UPPER with seller financing, on a 0.34-acre double lot. Longest DOM in any sweep so far. Detail page crawled Nov 10, 2026 — verify still active before acting. $46/sqft."
   },
   {
    "id": "5th-206-cache",
@@ -2473,7 +2473,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 224700,
-   "valueLabel": "Zestimate $224,700 (range $200,000-$238,000) \u00b7 tax assessed $150,110 \u00b7 Rent Zestimate $1,744/mo",
+   "valueLabel": "Zestimate $224,700 (range $200,000-$238,000) · tax assessed $150,110 · Rent Zestimate $1,744/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 1633,
@@ -2481,10 +2481,10 @@
    "type": "House",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/206-NW-5th-St-Cache-OK-73527/69626752_zpid/",
-   "dom": "Listed Dec 17, 2026 \u2014 1 day on Zillow at Dec 18 crawl",
+   "dom": "Listed Dec 17, 2026 — 1 day on Zillow at Dec 18 crawl",
    "deadline": null,
    "sweep": 6,
-   "notes": "Foreclosure offered by Auction.com, which may sell below market value. 2007-built house in Cache (Comanche County, ~10 min from Lawton) \u2014 newest build among the auction finds. Opening bid not shown \u2014 check Auction.com for the floor.",
+   "notes": "Foreclosure offered by Auction.com, which may sell below market value. 2007-built house in Cache (Comanche County, ~10 min from Lawton) — newest build among the auction finds. Opening bid not shown — check Auction.com for the floor.",
    "flags": [
     "Opening bid not published",
     "Foreclosure auction"
@@ -2498,7 +2498,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 279100,
-   "valueLabel": "Zestimate $279,100 (range $254,000-$304,000) \u00b7 tax assessed $243,130 \u00b7 Rent Zestimate $2,233/mo",
+   "valueLabel": "Zestimate $279,100 (range $254,000-$304,000) · tax assessed $243,130 · Rent Zestimate $2,233/mo",
    "beds": 4,
    "baths": 3,
    "sqft": 2457,
@@ -2506,10 +2506,10 @@
    "type": "House",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/2300-NW-118th-St-Oklahoma-City-OK-73120/21898204_zpid/",
-   "dom": "Listed Dec 17, 2026 \u2014 1 day on Zillow",
+   "dom": "Listed Dec 17, 2026 — 1 day on Zillow",
    "deadline": "Auction.com online auction starts Dec 19, 2026",
    "sweep": 6,
-   "notes": "Bank-owned Auction.com opportunity. Freshest OKC auction in the sweep \u2014 auction starts tomorrow, Dec 19. Opening bid not published on the Zillow page.",
+   "notes": "Bank-owned Auction.com opportunity. Freshest OKC auction in the sweep — auction starts tomorrow, Dec 19. Opening bid not published on the Zillow page.",
    "flags": [
     "Opening bid not published",
     "Bank-owned auction"
@@ -2523,7 +2523,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 192500,
-   "valueLabel": "Zestimate $192,500 (range $181,000-$202,000) \u00b7 tax assessed $173,500 \u00b7 Rent Zestimate $1,591/mo",
+   "valueLabel": "Zestimate $192,500 (range $181,000-$202,000) · tax assessed $173,500 · Rent Zestimate $1,591/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 1429,
@@ -2531,10 +2531,10 @@
    "type": "House",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/8904-S-Charlotte-Dr-Oklahoma-City-OK-73159/21965551_zpid/",
-   "dom": "Listed Dec 13, 2026 \u2014 4 days on Zillow at Dec 18 crawl",
+   "dom": "Listed Dec 13, 2026 — 4 days on Zillow at Dec 18 crawl",
    "deadline": null,
    "sweep": 6,
-   "notes": "Foreclosure offered by Auction.com, which may sell below market value. Opening bid not published \u2014 check Auction.com for bid and date.",
+   "notes": "Foreclosure offered by Auction.com, which may sell below market value. Opening bid not published — check Auction.com for bid and date.",
    "flags": [
     "Opening bid not published",
     "Foreclosure auction"
@@ -2548,7 +2548,7 @@
    "price": 57200,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$68/sqft \u00b7 Lawton median list $193,450 (Homes.com, Dec 18 live page)",
+   "valueLabel": "$68/sqft · Lawton median list $193,450 (Homes.com, Dec 18 live page)",
    "beds": 3,
    "baths": 1,
    "sqft": 840,
@@ -2559,7 +2559,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 6,
-   "notes": "NEW PRICE per listing \u2014 largest dollar cut among Lawton MLS finds this sweep. Updated exterior paint, covered carport, wood-look vinyl flooring throughout. Listing pitches room for return on investment.",
+   "notes": "NEW PRICE per listing — largest dollar cut among Lawton MLS finds this sweep. Updated exterior paint, covered carport, wood-look vinyl flooring throughout. Listing pitches room for return on investment.",
    "flags": [
     "Price drop"
    ],
@@ -2584,7 +2584,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 6,
-   "notes": "Newly remodeled, move-in ready: new paint, updated windows, wood-look vinyl plank, new HVAC, new roof on home and carport, dedicated laundry/mudroom. Live Homes.com page Dec 18 shows $84,000 / $11K drop (an older search snippet showed $90,000 / $9K \u2014 live page governs).",
+   "notes": "Newly remodeled, move-in ready: new paint, updated windows, wood-look vinyl plank, new HVAC, new roof on home and carport, dedicated laundry/mudroom. Live Homes.com page Dec 18 shows $84,000 / $11K drop (an older search snippet showed $90,000 / $9K — live page governs).",
    "flags": [],
    "priceDrop": "$11K price drop"
   },
@@ -2630,7 +2630,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 6,
-   "notes": "Fully renovated corner-lot home \u2014 updated kitchen, spacious living room. Near Walmart/Sam's/Walgreens. Note: a different Euclid Ave address (1704 NW Euclid) appeared in a stale 2020 HUD aggregator in Sweep #1 \u2014 this is 1714, a live MLS listing.",
+   "notes": "Fully renovated corner-lot home — updated kitchen, spacious living room. Near Walmart/Sam's/Walgreens. Note: a different Euclid Ave address (1704 NW Euclid) appeared in a stale 2020 HUD aggregator in Sweep #1 — this is 1714, a live MLS listing.",
    "flags": [],
    "priceDrop": "$4K price drop"
   },
@@ -2745,7 +2745,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 6,
-   "notes": "Tenant occupied month-to-month \u2014 known income-based investment per listing. One of three properties that can be sold as a package deal.",
+   "notes": "Tenant occupied month-to-month — known income-based investment per listing. One of three properties that can be sold as a package deal.",
    "flags": [
     "Tenant-occupied",
     "Package deal"
@@ -2760,7 +2760,7 @@
    "price": 75000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$63/sqft \u00b7 tenant willing to sign new lease at $750/mo (~12% gross at ask)",
+   "valueLabel": "$63/sqft · tenant willing to sign new lease at $750/mo (~12% gross at ask)",
    "beds": 2,
    "baths": 1,
    "sqft": 1200,
@@ -2784,7 +2784,7 @@
    "price": 95000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "Tenant-occupied, generates $998/mo rental income (~12.6% gross at ask) \u00b7 taxes under $700/yr",
+   "valueLabel": "Tenant-occupied, generates $998/mo rental income (~12.6% gross at ask) · taxes under $700/yr",
    "beds": 3,
    "baths": 2,
    "sqft": 1100,
@@ -2833,7 +2833,7 @@
    "price": 75000,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$94/sqft \u00b7 house on two lots",
+   "valueLabel": "$94/sqft · house on two lots",
    "beds": 3,
    "baths": 1,
    "sqft": 800,
@@ -2844,7 +2844,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 6,
-   "notes": "Affordable home situated on two lots with updates throughout \u2014 the second lot is the spread (extra space / possible split, verify zoning). Marketed to first-time buyers and investors.",
+   "notes": "Affordable home situated on two lots with updates throughout — the second lot is the spread (extra space / possible split, verify zoning). Marketed to first-time buyers and investors.",
    "flags": [
     "Two lots"
    ]
@@ -2855,7 +2855,7 @@
    "city": "Altus, OK 73521",
    "area": "lawton",
    "price": null,
-   "priceLabel": "No opening bid published \u2014 appraised value only",
+   "priceLabel": "No opening bid published — appraised value only",
    "value": 181333,
    "valueLabel": "Appraised real value $181,333.34 per the sheriff's sale notice (Case No. CJ-2026-00007)",
    "beds": null,
@@ -2868,7 +2868,7 @@
    "dom": "Legal notice published in The Altus Times Dec 18, 2026",
    "deadline": "Sheriff sale Jan 21, 2027, 10:00 AM, main lobby, Jackson County Sheriff's Office, Altus",
    "sweep": 6,
-   "notes": "Notice of Sale: Lot 12, Block 2, Hillcrest Second Addition, Altus. Sold to highest cash bidder with appraisement. Oklahoma sheriff sales generally require bidding at least two-thirds of appraised value \u2014 verify the floor with the sheriff before valuing the spread; no minimum was printed in the excerpt read.",
+   "notes": "Notice of Sale: Lot 12, Block 2, Hillcrest Second Addition, Altus. Sold to highest cash bidder with appraisement. Oklahoma sheriff sales generally require bidding at least two-thirds of appraised value — verify the floor with the sheriff before valuing the spread; no minimum was printed in the excerpt read.",
    "flags": [
     "Sheriff sale",
     "Cash bidder",
@@ -2894,9 +2894,9 @@
    "dom": "Listed Oct 26, 2026",
    "deadline": null,
    "sweep": 6,
-   "notes": "Perfect for an investor per listing. 1925 Southland home, 0.5-acre-or-less lot, fireplace, separate laundry, fenced backyard with storage. Detail page crawled Nov 23, 2026 \u2014 verify still active.",
+   "notes": "Perfect for an investor per listing. 1925 Southland home, 0.5-acre-or-less lot, fireplace, separate laundry, fenced backyard with storage. Detail page crawled Nov 23, 2026 — verify still active.",
    "flags": [
-    "Verify still active \u2014 page crawled Nov 23"
+    "Verify still active — page crawled Nov 23"
    ]
   },
   {
@@ -3377,9 +3377,9 @@
    "type": "House",
    "source": "MLS via Redfin",
    "url": "https://www.redfin.com/OK/Duncan/710-S-8th-St-73533/home/74010612",
-   "dom": "Redfin crawl 18 days old at Dec 20 \u2014 verify still active",
+   "dom": "Redfin crawl 18 days old at Dec 20 — verify still active",
    "deadline": null,
-   "notes": "Cheapest Duncan house found. 2bd/1ba + detached garage, pitched to investors/DIY. Seller reserves access easement to their billboard on the property after closing \u2014 price that encumbrance in.",
+   "notes": "Cheapest Duncan house found. 2bd/1ba + detached garage, pitched to investors/DIY. Seller reserves access easement to their billboard on the property after closing — price that encumbrance in.",
    "flags": [
     "Verify still active",
     "Billboard easement reserved"
@@ -3404,7 +3404,7 @@
    "url": "https://www.redfin.com/OK/Duncan/715-N-H-St-73533/home/74020096",
    "dom": "Listing updated Dec 14, 2026",
    "deadline": null,
-   "notes": "Interior repairs needed incl. wall with exposed insulation; enclosed porch, attached garage, garden room in back. Note: Redfin URL slug says 715 N H but listing address is 617 N H St \u2014 verify exact address.",
+   "notes": "Interior repairs needed incl. wall with exposed insulation; enclosed porch, attached garage, garden room in back. Note: Redfin URL slug says 715 N H but listing address is 617 N H St — verify exact address.",
    "flags": [
     "Verify exact address"
    ],
@@ -3428,7 +3428,7 @@
    "url": "https://crosscrealty.com/home-search/listings/7717497979237278431-1214-N-9th-Street",
    "dom": "Published Dec 14, 2026; page crawled ~6 hours before Dec 20 sweep",
    "deadline": null,
-   "notes": "Investor full rehab: new roof, new HVAC, water/moisture interior damage. Good bones per listing \u2014 updated electrical panel, most windows good, hardwood floors and cabinets salvageable, water heater decent. Detached shed.",
+   "notes": "Investor full rehab: new roof, new HVAC, water/moisture interior damage. Good bones per listing — updated electrical panel, most windows good, hardwood floors and cabinets salvageable, water heater decent. Detached shed.",
    "flags": [
     "Full rehab"
    ],
@@ -3452,7 +3452,7 @@
    "url": "https://www.zillow.com/homedetails/717-Carter-St-SE-Ardmore-OK-73401/84249680_zpid/",
    "dom": "Price cut Nov 28, 2026; Zillow crawl 8 days old",
    "deadline": null,
-   "notes": "Two-story 4bd/2ba investor special, currently CONDEMNED and in probate \u2014 court approval required, sold as-is. Buyer must verify condemnation/rehab requirements with the city. Deep discount is the condemnation + probate risk.",
+   "notes": "Two-story 4bd/2ba investor special, currently CONDEMNED and in probate — court approval required, sold as-is. Buyer must verify condemnation/rehab requirements with the city. Deep discount is the condemnation + probate risk.",
    "flags": [
     "Condemned",
     "Probate / court approval",
@@ -3478,7 +3478,7 @@
    "url": "https://www.redfin.com/OK/Duncan/209-S-7th-St-73533/home/74028299",
    "dom": "Listing updated Dec 15, 2026",
    "deadline": null,
-   "notes": "Recently updated flooring and paint, CH/A, space heater, ready to move in per listing. Lightest-rehab Duncan find this sweep \u2014 rental-ready profile at $43/sqft.",
+   "notes": "Recently updated flooring and paint, CH/A, space heater, ready to move in per listing. Lightest-rehab Duncan find this sweep — rental-ready profile at $43/sqft.",
    "flags": [],
    "sweep": 8
   },
@@ -3488,9 +3488,9 @@
    "city": "Foster, OK 73434",
    "area": "lawton",
    "price": null,
-   "priceLabel": "Sheriff sale \u2014 no minimum printed",
+   "priceLabel": "Sheriff sale — no minimum printed",
    "value": 120000,
-   "valueLabel": "Appraised $120,000 (Case CJ-2026-00034); OK sales generally floor at 2/3 of appraisal (~$80,000) \u2014 verify",
+   "valueLabel": "Appraised $120,000 (Case CJ-2026-00034); OK sales generally floor at 2/3 of appraisal (~$80,000) — verify",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -3525,7 +3525,7 @@
    "url": "https://www.homes.com/lawton-ok/under-100k/",
    "dom": "On live Homes.com under-$100K page crawled Dec 20, 2026",
    "deadline": null,
-   "notes": "Vacant cleared lot, ~6,970 sqft, ready for build/invest. Cheapest Lawton lot this sweep \u2014 verify zoning, utilities, permitted uses.",
+   "notes": "Vacant cleared lot, ~6,970 sqft, ready for build/invest. Cheapest Lawton lot this sweep — verify zoning, utilities, permitted uses.",
    "flags": [
     "Verify zoning/utilities"
    ],
@@ -3597,7 +3597,7 @@
    "url": "https://www.homes.com/lawton-ok/under-100k/",
    "dom": "On live Homes.com under-$100K page crawled Dec 20, 2026",
    "deadline": null,
-   "notes": "Fully remodeled: new roof, HVAC, water heater, kitchen, flooring, siding, windows. 1bd is the constraint \u2014 land + remodel carry the value; verify rentability of a 1-bed at this price.",
+   "notes": "Fully remodeled: new roof, HVAC, water heater, kitchen, flooring, siding, windows. 1bd is the constraint — land + remodel carry the value; verify rentability of a 1-bed at this price.",
    "flags": [
     "Price drop",
     "1-bed only"
@@ -3612,7 +3612,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 249100,
-   "valueLabel": "Zestimate $249,100; tax assessed ~$262K per crawl (truncated \u2014 verify)",
+   "valueLabel": "Zestimate $249,100; tax assessed ~$262K per crawl (truncated — verify)",
    "beds": 3,
    "baths": 3,
    "sqft": 1931,
@@ -3622,7 +3622,7 @@
    "url": "https://www.zillow.com/homedetails/8209-Harvest-Hills-Rd-Oklahoma-City-OK-73132/22012918_zpid/",
    "dom": "Zillow crawl 14 hours old at Dec 20; on market since Aug 27, 2026",
    "deadline": null,
-   "notes": "Bank-owned Auction.com opportunity, 3bd/3ba on 0.25 acre. Opening bid not in crawl \u2014 check Auction.com for floor/date before valuing spread.",
+   "notes": "Bank-owned Auction.com opportunity, 3bd/3ba on 0.25 acre. Opening bid not in crawl — check Auction.com for floor/date before valuing spread.",
    "flags": [
     "Opening bid not published",
     "Foreclosure auction"
@@ -3647,7 +3647,7 @@
    "url": "https://www.zillow.com/homedetails/2600-N-Ann-Arbor-Ave-APT-130-Oklahoma-City-OK-73127/21933524_zpid/",
    "dom": "Listed Nov 3, 2026; listing updated ~6 hours before Dec 20 crawl",
    "deadline": null,
-   "notes": "Corner townhouse sold AS-IS with tenant in place at $1,200/mo (24% gross at ask before HOA). HOA $334/mo covers gas, water, trash, cable/internet, exterior maintenance \u2014 net the HOA before valuing. $54/sqft.",
+   "notes": "Corner townhouse sold AS-IS with tenant in place at $1,200/mo (24% gross at ask before HOA). HOA $334/mo covers gas, water, trash, cable/internet, exterior maintenance — net the HOA before valuing. $54/sqft.",
    "flags": [
     "Tenant-occupied",
     "HOA $334/mo",
@@ -3673,7 +3673,7 @@
    "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
    "dom": "On live Homes.com under-$100K page crawled Dec 20, 2026",
    "deadline": null,
-   "notes": "Sold as-is; expanded beyond recorded sqft so true $/sqft is lower \u2014 verify actual size/permits for the expansion.",
+   "notes": "Sold as-is; expanded beyond recorded sqft so true $/sqft is lower — verify actual size/permits for the expansion.",
    "flags": [
     "As-is",
     "Verify expansion permits"
@@ -3698,7 +3698,7 @@
    "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
    "dom": "On live Homes.com under-$100K page crawled Dec 20, 2026",
    "deadline": null,
-   "notes": "Listed as Unlisted Address on Homes.com; description gives 5417 Grace Ave, Spencer. Cash-buyers-only renovation project \u2014 pull detail page for condition/sqft before valuing.",
+   "notes": "Listed as Unlisted Address on Homes.com; description gives 5417 Grace Ave, Spencer. Cash-buyers-only renovation project — pull detail page for condition/sqft before valuing.",
    "flags": [
     "Cash only",
     "Verify address/detail"
@@ -3738,7 +3738,7 @@
    "price": 99500,
    "priceLabel": "Ask",
    "value": null,
-   "valueLabel": "$18K price drop \u2014 largest NTX cut this sweep; $86/sqft",
+   "valueLabel": "$18K price drop — largest NTX cut this sweep; $86/sqft",
    "beds": 4,
    "baths": 2,
    "sqft": 1164,
@@ -3772,7 +3772,7 @@
    "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
    "dom": "On live Homes.com under-$100K page crawled Dec 20, 2026",
    "deadline": null,
-   "notes": "Corner lot inside city limits near Hwy 79; buying 136 Cottonwood too gives ~0.5 acre. Cheapest NTX land entry this sweep \u2014 verify utilities/zoning.",
+   "notes": "Corner lot inside city limits near Hwy 79; buying 136 Cottonwood too gives ~0.5 acre. Cheapest NTX land entry this sweep — verify utilities/zoning.",
    "flags": [
     "Verify utilities/zoning"
    ],
@@ -3901,7 +3901,7 @@
    "price": 84750,
    "priceLabel": "Ask (bank-owned auction)",
    "value": 157700,
-   "valueLabel": "Zestimate $157,700 (range $140,000-$172,000) \u00b7 Rent Zestimate $1,358/mo",
+   "valueLabel": "Zestimate $157,700 (range $140,000-$172,000) · Rent Zestimate $1,358/mo",
    "beds": 3,
    "baths": 1,
    "sqft": 1119,
@@ -3952,7 +3952,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 299800,
-   "valueLabel": "Zestimate $299,800 (range $273,000-$327,000) \u00b7 tax assessed $247,503 \u00b7 Rent Zestimate $2,801/mo",
+   "valueLabel": "Zestimate $299,800 (range $273,000-$327,000) · tax assessed $247,503 · Rent Zestimate $2,801/mo",
    "beds": 4,
    "baths": 3,
    "sqft": null,
@@ -4002,7 +4002,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 103600,
-   "valueLabel": "Zestimate $103,600 (range $81,000-$125,000) \u00b7 tax assessed $52,166 \u00b7 Rent Zestimate $1,116/mo",
+   "valueLabel": "Zestimate $103,600 (range $81,000-$125,000) · tax assessed $52,166 · Rent Zestimate $1,116/mo",
    "beds": 3,
    "baths": 1,
    "sqft": 875,
@@ -4073,7 +4073,7 @@
    "address": "2109 NE 12th St",
    "city": "Oklahoma City, OK 73117",
    "area": "okc",
-   "price": 89000,
+   "price": 85000,
    "priceLabel": "Ask",
    "value": null,
    "valueLabel": null,
@@ -4089,7 +4089,7 @@
    "sweep": 9,
    "notes": "2bd/1ba, 1,026 sqft ($87/sqft). Move-in ready in current condition with update upside per listing - lightest rehab profile among this sweep's OKC price cuts.",
    "flags": [],
-   "priceDrop": "$6K price drop"
+   "priceDrop": "$4K price drop ($89,000 → $85,000)"
   },
   {
    "id": "1609-nw-6th-st-okc",
@@ -4410,7 +4410,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 231600,
-   "valueLabel": "Zestimate $231,600 \u00b7 lender assumed it at $222,070 in foreclosure (Mar 2026)",
+   "valueLabel": "Zestimate $231,600 · lender assumed it at $222,070 in foreclosure (Mar 2026)",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -4421,7 +4421,7 @@
    "dom": "Listed by bank Aug 29, 2025",
    "deadline": null,
    "sweep": 10,
-   "notes": "ServiceLink auction. Bed/bath/sqft not in the crawl \u2014 pull the detail page before acting. Crawl 4 days old.",
+   "notes": "ServiceLink auction. Bed/bath/sqft not in the crawl — pull the detail page before acting. Crawl 4 days old.",
    "flags": [
     "Opening bid not published",
     "Verify detail page"
@@ -4435,7 +4435,7 @@
    "price": null,
    "priceLabel": "Ask not published (pre-foreclosure)",
    "value": 81700,
-   "valueLabel": "Zestimate $81,700 (range $65,000-$90,000) \u00b7 Rent Zestimate $876/mo",
+   "valueLabel": "Zestimate $81,700 (range $65,000-$90,000) · Rent Zestimate $876/mo",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -4494,7 +4494,7 @@
    "dom": "Listed Oct 27, 2026",
    "deadline": null,
    "sweep": 10,
-   "notes": "Existing house is given no value and is being sold strictly as-is \u2014 ideal footprint for redevelopment per listing. Page crawled 28 days ago \u2014 verify still active.",
+   "notes": "Existing house is given no value and is being sold strictly as-is — ideal footprint for redevelopment per listing. Page crawled 28 days ago — verify still active.",
    "flags": [
     "As-is",
     "House given no value",
@@ -4566,7 +4566,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 10,
-   "notes": "Build here \u2014 utilities available at the street. Cheapest lot this sweep.",
+   "notes": "Build here — utilities available at the street. Cheapest lot this sweep.",
    "flags": []
   },
   {
@@ -4588,7 +4588,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Xome bank-owned auction, listed Dec 9, 2026. Cash / cash-equivalent only, no inspection or financing contingencies, no buyer premium, buyer pays closing costs. Ask $170,000 vs $325,391 foreclosure basis \u2014 widest basis spread this sweep. Crawl 2 days old \u2014 verify live.",
+   "notes": "Xome bank-owned auction, listed Dec 9, 2026. Cash / cash-equivalent only, no inspection or financing contingencies, no buyer premium, buyer pays closing costs. Ask $170,000 vs $325,391 foreclosure basis — widest basis spread this sweep. Crawl 2 days old — verify live.",
    "flags": [
     "Cash only",
     "Auction",
@@ -4639,7 +4639,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "$27K price drop \u2014 largest dollar cut in Duncan this sweep. Listing pitches 'INSTANT EQUITY,' updated in last 3 years, room to make it your own.",
+   "notes": "$27K price drop — largest dollar cut in Duncan this sweep. Listing pitches 'INSTANT EQUITY,' updated in last 3 years, room to make it your own.",
    "flags": [
     "$27K price drop"
    ]
@@ -4663,7 +4663,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "$6K price drop. Investors and DIYers Special \u2014 property is currently condemned; buyer must confirm city rehab/demo requirements. Dead-end street backing Cardinal Park.",
+   "notes": "$6K price drop. Investors and DIYers Special — property is currently condemned; buyer must confirm city rehab/demo requirements. Dead-end street backing Cardinal Park.",
    "flags": [
     "$6K price drop",
     "Condemned"
@@ -4688,7 +4688,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Condemned, sold AS-IS, needs to be brought up to code \u2014 buyer due diligence through City of Ardmore. New roof already done. Corner lot, fenced yard, investment property pitch.",
+   "notes": "Condemned, sold AS-IS, needs to be brought up to code — buyer due diligence through City of Ardmore. New roof already done. Corner lot, fenced yard, investment property pitch.",
    "flags": [
     "Condemned",
     "As-is"
@@ -4713,7 +4713,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "$5K price drop. Two units on one lot: 2bd/1ba house plus adjoining 2bd/1ba garage apartment, separate meters, 2-car garage under apt \u2014 live in one, rent one.",
+   "notes": "$5K price drop. Two units on one lot: 2bd/1ba house plus adjoining 2bd/1ba garage apartment, separate meters, 2-car garage under apt — live in one, rent one.",
    "flags": [
     "$5K price drop",
     "Dual income"
@@ -4786,7 +4786,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Owner financing stated in listing: 10% down, 10% interest, 10-year note. Fixer-upper house plus 2 extra vacant lots \u2014 3 parcels, just over half an acre on a corner. Renovate, build, or hold.",
+   "notes": "Owner financing stated in listing: 10% down, 10% interest, 10-year note. Fixer-upper house plus 2 extra vacant lots — 3 parcels, just over half an acre on a corner. Renovate, build, or hold.",
    "flags": [
     "Owner financing",
     "Fixer upper",
@@ -4836,7 +4836,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Sold as-is on a spacious double lot \u2014 renovation or redevelopment opportunity, room for expansion/future improvements.",
+   "notes": "Sold as-is on a spacious double lot — renovation or redevelopment opportunity, room for expansion/future improvements.",
    "flags": [
     "As-is",
     "Double lot"
@@ -4861,7 +4861,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Calling all Investors and DIYers \u2014 ready for your vision, detached two-car garage, east Duncan near Hillcrest Splash Pad. $65/sqft.",
+   "notes": "Calling all Investors and DIYers — ready for your vision, detached two-car garage, east Duncan near Hillcrest Splash Pad. $65/sqft.",
    "flags": [
     "Investor special"
    ]
@@ -4885,7 +4885,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Now vacant investment opportunity \u2014 listing claims potential $600/mo rental income. New roof, updated plumbing and electrical already done; wheelchair ramp.",
+   "notes": "Now vacant investment opportunity — listing claims potential $600/mo rental income. New roof, updated plumbing and electrical already done; wheelchair ramp.",
    "flags": []
   },
   {
@@ -4893,7 +4893,7 @@
    "address": "511 S 11th St",
    "city": "Duncan, OK 73533",
    "area": "lawton",
-   "price": 42500,
+   "price": 38250,
    "priceLabel": "Ask",
    "value": null,
    "valueLabel": null,
@@ -4907,10 +4907,11 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "$7K price drop. Pitched as portfolio pick-up or rehab-for-residence; metal roof.",
+   "notes": "$7K price drop. Pitched as portfolio pick-up or rehab-for-residence; metal roof. Further drop to $38,250 seen Jan 1, 2027.",
    "flags": [
-    "$7K price drop"
-   ]
+    "$12K total price drop"
+   ],
+   "priceDrop": "$4,250 drop from tracked $42,500 (Homes.com badge: $12K total drop)"
   },
   {
    "id": "1421-2nd-ave-ne",
@@ -4931,7 +4932,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "$52/sqft. Investment opportunity: 2bd/1ba plus 3 unfinished bedrooms and 1 unfinished bathroom, large lot \u2014 convert to duplex or add a unit per listing.",
+   "notes": "$52/sqft. Investment opportunity: 2bd/1ba plus 3 unfinished bedrooms and 1 unfinished bathroom, large lot — convert to duplex or add a unit per listing.",
    "flags": [
     "Duplex potential"
    ]
@@ -5004,7 +5005,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "$10K price drop. Move-in-ready pitch, agent/owner, spacious backyard \u2014 first-time buyer or investor angle.",
+   "notes": "$10K price drop. Move-in-ready pitch, agent/owner, spacious backyard — first-time buyer or investor angle.",
    "flags": [
     "$10K price drop"
    ]
@@ -5074,7 +5075,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Highly desirable Canyon Trails building lot, $49,412/acre \u2014 subdivision of beautiful homes, interesting terrain, convenient to main corridors.",
+   "notes": "Highly desirable Canyon Trails building lot, $49,412/acre — subdivision of beautiful homes, interesting terrain, convenient to main corridors.",
    "flags": []
   },
   {
@@ -5096,7 +5097,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "0.25-acre lot centrally located near shopping and hotels \u2014 cheap absolute entry on today's live page.",
+   "notes": "0.25-acre lot centrally located near shopping and hotels — cheap absolute entry on today's live page.",
    "flags": []
   },
   {
@@ -5118,7 +5119,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 11,
-   "notes": "Developing-area lot, listed city as 'Wichita, TX 76301' on Homes.com (Wichita Falls ZIP). Listing pitches easy owner terms \u2014 verify terms and exact location before valuing.",
+   "notes": "Developing-area lot, listed city as 'Wichita, TX 76301' on Homes.com (Wichita Falls ZIP). Listing pitches easy owner terms — verify terms and exact location before valuing.",
    "flags": [
     "Owner terms pitched",
     "Verify location"
@@ -5320,7 +5321,7 @@
    "price": 100000,
    "priceLabel": "Est. auction price (Xome)",
    "value": 217100,
-   "valueLabel": "Zestimate $217,100 (range $204\u2013228k) \u00b7 tax assessed $194,670 \u00b7 Rent Zestimate $1,528/mo",
+   "valueLabel": "Zestimate $217,100 (range $204–228k) · tax assessed $194,670 · Rent Zestimate $1,528/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 1683,
@@ -5331,11 +5332,11 @@
    "dom": "92 days on Zillow; listed Sep 1, 2026",
    "deadline": null,
    "sweep": 13,
-   "notes": "$59/sqft. Cash/cash-equivalent only, no inspection/financing contingencies, no buyer premium, foreclosure deed recorded. Page crawled Dec 2 \u2014 Zillow checked 18 hours ago, verify auction still open.",
+   "notes": "$59/sqft. Cash/cash-equivalent only, no inspection/financing contingencies, no buyer premium, foreclosure deed recorded. Page crawled Dec 2 — Zillow checked 18 hours ago, verify auction still open.",
    "flags": [
     "Cash only",
     "No contingencies",
-    "Verify still active \u2014 crawl Dec 2"
+    "Verify still active — crawl Dec 2"
    ]
   },
   {
@@ -5346,7 +5347,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 156400,
-   "valueLabel": "Zestimate $156,400 (range $138\u2013167k) \u00b7 Rent Zestimate $1,511/mo",
+   "valueLabel": "Zestimate $156,400 (range $138–167k) · Rent Zestimate $1,511/mo",
    "beds": 4,
    "baths": 2,
    "sqft": 1285,
@@ -5370,7 +5371,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 148400,
-   "valueLabel": "Zestimate $148,400 (range $134\u2013156k) \u00b7 tax assessed $144,421 \u00b7 Rent Zestimate $1,206/mo",
+   "valueLabel": "Zestimate $148,400 (range $134–156k) · tax assessed $144,421 · Rent Zestimate $1,206/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 1104,
@@ -5381,7 +5382,7 @@
    "dom": "Listed Nov 17, 2026 (32 days on Zillow)",
    "deadline": null,
    "sweep": 13,
-   "notes": "ServiceLink auction, Sullivan Village. Judicial foreclosure, lis pendens Jan 27, 2026. Page crawled Dec 20 \u2014 verify.",
+   "notes": "ServiceLink auction, Sullivan Village. Judicial foreclosure, lis pendens Jan 27, 2026. Page crawled Dec 20 — verify.",
    "flags": [
     "Opening bid not published"
    ]
@@ -5405,7 +5406,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 13,
-   "notes": "Property features 7 storage units, in-town, prime location. Residential zoned \u2014 buyer would need to look into rezoning if commercial use is desired. Income-asset angle at $54,000.",
+   "notes": "Property features 7 storage units, in-town, prime location. Residential zoned — buyer would need to look into rezoning if commercial use is desired. Income-asset angle at $54,000.",
    "flags": [
     "Rezoning may be required for commercial use"
    ]
@@ -5463,9 +5464,9 @@
    "city": "Ardmore, OK 73401",
    "area": "okc",
    "price": 64100,
-   "priceLabel": "List price (Auction.com online bidding \u2014 not the final reserve)",
+   "priceLabel": "List price (Auction.com online bidding — not the final reserve)",
    "value": 248197,
-   "valueLabel": "Redfin area median sale price $248,197 \u00b7 Rent est. $1,577/mo",
+   "valueLabel": "Redfin area median sale price $248,197 · Rent est. $1,577/mo",
    "beds": 3,
    "baths": 1,
    "sqft": 1266,
@@ -5473,12 +5474,12 @@
    "type": "House",
    "source": "Auction.com / Redfin",
    "url": "https://www.redfin.com/OK/Ardmore/908-G-St-SW-73401/home/143122078",
-   "dom": "Published Dec 24, 2026 \u2014 1 day on Redfin",
+   "dom": "Published Dec 24, 2026 — 1 day on Redfin",
    "deadline": null,
    "sweep": 14,
    "notes": "$51/sqft, built 1995, 0.16-ac lot, 1-car garage. Freshest find in recent sweeps. Listing states list price is not the seller's final reserve and directs bids to Auction.com.",
    "flags": [
-    "Auction \u2014 reserve not disclosed"
+    "Auction — reserve not disclosed"
    ]
   },
   {
@@ -5489,7 +5490,7 @@
    "price": 82900,
    "priceLabel": "Ask",
    "value": 292450,
-   "valueLabel": "Ardmore median sale price $292,450 (Homes.com) \u00b7 $201 average $/sqft in Ardmore",
+   "valueLabel": "Ardmore median sale price $292,450 (Homes.com) · $201 average $/sqft in Ardmore",
    "beds": 2,
    "baths": 1.5,
    "sqft": 1220,
@@ -5500,7 +5501,7 @@
    "dom": null,
    "deadline": null,
    "sweep": 14,
-   "notes": "$68/sqft vs $201 Ardmore average $/sqft on the same live page. Cottage-style, wooden floors, carport with enclosed utility room. No distress wording \u2014 verify condition.",
+   "notes": "$68/sqft vs $201 Ardmore average $/sqft on the same live page. Cottage-style, wooden floors, carport with enclosed utility room. No distress wording — verify condition.",
    "flags": []
   },
   {
@@ -5599,7 +5600,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 175300,
-   "valueLabel": "Zestimate $175,300 (range $160,000-$184,000) \u00b7 tax assessed $159,593 \u00b7 Rent Zestimate $1,426/mo",
+   "valueLabel": "Zestimate $175,300 (range $160,000-$184,000) · tax assessed $159,593 · Rent Zestimate $1,426/mo",
    "beds": 3,
    "baths": 1,
    "sqft": 1806,
@@ -5607,7 +5608,7 @@
    "type": "House",
    "source": "Auction.com",
    "url": "https://www.zillow.com/homedetails/1923-Windsor-Dr-Duncan-OK-73533/84322419_zpid/",
-   "dom": "Listed Dec 21, 2026 \u2014 5 days on Zillow",
+   "dom": "Listed Dec 21, 2026 — 5 days on Zillow",
    "deadline": null,
    "sweep": 15,
    "notes": "Foreclosure property offered by Auction.com, which may sell below market value. Freshest auction find this sweep.",
@@ -5623,7 +5624,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 173300,
-   "valueLabel": "Zestimate $173,300 (range $146,000-$189,000) \u00b7 tax assessed $121,878",
+   "valueLabel": "Zestimate $173,300 (range $146,000-$189,000) · tax assessed $121,878",
    "beds": 3,
    "baths": 2,
    "sqft": 1568,
@@ -5634,7 +5635,7 @@
    "dom": "Date on market Jan 10, 2026 (Zillow feed)",
    "deadline": "Auction started Dec 21, 2026",
    "sweep": 15,
-   "notes": "Bank-owned auction opportunity on 0.75 acres. Page crawled Dec 23 \u2014 verify auction status on Auction.com.",
+   "notes": "Bank-owned auction opportunity on 0.75 acres. Page crawled Dec 23 — verify auction status on Auction.com.",
    "flags": [
     "Opening bid not published",
     "Verify auction status"
@@ -5648,7 +5649,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 193700,
-   "valueLabel": "Zestimate $193,700 (range $165,000-$209,000) \u00b7 tax assessed $145,268 \u00b7 Rent Zestimate $1,648/mo",
+   "valueLabel": "Zestimate $193,700 (range $165,000-$209,000) · tax assessed $145,268 · Rent Zestimate $1,648/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 2276,
@@ -5659,10 +5660,10 @@
    "dom": "Listed Nov 16, 2026",
    "deadline": null,
    "sweep": 15,
-   "notes": "Foreclosure property offered by Auction.com. Judicial foreclosure, lis pendens Jun 1, 2026, 0.42 acres. Page crawled Dec 15 \u2014 verify still in auction.",
+   "notes": "Foreclosure property offered by Auction.com. Judicial foreclosure, lis pendens Jun 1, 2026, 0.42 acres. Page crawled Dec 15 — verify still in auction.",
    "flags": [
     "Opening bid not published",
-    "Page crawled Dec 15 \u2014 verify"
+    "Page crawled Dec 15 — verify"
    ]
   },
   {
@@ -5673,7 +5674,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 285900,
-   "valueLabel": "Zestimate $285,900 (range $263,000-$300,000) \u00b7 tax assessed $290,875 \u00b7 Rent Zestimate $1,906/mo",
+   "valueLabel": "Zestimate $285,900 (range $263,000-$300,000) · tax assessed $290,875 · Rent Zestimate $1,906/mo",
    "beds": 4,
    "baths": 2,
    "sqft": 1792,
@@ -5684,7 +5685,7 @@
    "dom": "Listed Nov 30, 2026",
    "deadline": "Auction starts Dec 29, 2026",
    "sweep": 15,
-   "notes": "Bank-owned auction opportunity. Page crawled Dec 22 \u2014 verify start date on Auction.com.",
+   "notes": "Bank-owned auction opportunity. Page crawled Dec 22 — verify start date on Auction.com.",
    "flags": [
     "Opening bid not published"
    ]
@@ -5697,7 +5698,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 168600,
-   "valueLabel": "Zestimate $168,600 (range $160\u2013177k) \u00b7 tax assessed $178,180 \u00b7 Rent Zestimate $1,526/mo",
+   "valueLabel": "Zestimate $168,600 (range $160–177k) · tax assessed $178,180 · Rent Zestimate $1,526/mo",
    "beds": 3,
    "baths": 2,
    "sqft": 1700,
@@ -5707,10 +5708,10 @@
    "url": "https://www.zillow.com/homedetails/6804-SW-Bainbridge-Ave-Lawton-OK-73505/49461397_zpid/",
    "dom": "Listed Dec 8, 2026",
    "deadline": null,
-   "notes": "Auction.com auction on 1 acre, SW Lawton. Sold AS-IS, flooring needs to be replaced per listing. Zillow page crawled Dec 21 \u2014 verify auction status and opening floor on Auction.com.",
+   "notes": "Auction.com auction on 1 acre, SW Lawton. Sold AS-IS, flooring needs to be replaced per listing. Zillow page crawled Dec 21 — verify auction status and opening floor on Auction.com.",
    "flags": [
     "Opening bid not published",
-    "Stale crawl \u2014 verify"
+    "Stale crawl — verify"
    ],
    "sweep": 16
   },
@@ -5733,7 +5734,7 @@
    "dom": "Listed Oct 12, 2026",
    "deadline": null,
    "priceDrop": "$10K in price reductions (to $84K Nov 10, to $79K Dec 3)",
-   "notes": "~1,196 sqft ($66/sqft) on a 5,776 sqft lot. Marketed to investors / as a renovation project. Bed/bath not shown on the detail page \u2014 pull before acting. Detail page crawled Dec 29, 2026.",
+   "notes": "~1,196 sqft ($66/sqft) on a 5,776 sqft lot. Marketed to investors / as a renovation project. Bed/bath not shown on the detail page — pull before acting. Detail page crawled Dec 29, 2026.",
    "flags": [],
    "sweep": 16
   },
@@ -5745,7 +5746,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 177800,
-   "valueLabel": "Zestimate $177,800 (range $169\u2013187k); tax assessed $141,000; Rent Zestimate $1,739/mo",
+   "valueLabel": "Zestimate $177,800 (range $169–187k); tax assessed $141,000; Rent Zestimate $1,739/mo",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -5755,7 +5756,7 @@
    "url": "https://www.zillow.com/homedetails/2125-NW-118th-Ter-Oklahoma-City-OK-73120/21898489_zpid/",
    "dom": "Listed Nov 4, 2026 (52 days on Zillow)",
    "deadline": "Auction started Dec 29, 2026",
-   "notes": "Bank-owned auction. Bed/bath/sqft not published in the crawl \u2014 check Auction.com for the opening floor before valuing the spread. Zillow page crawled Dec 26.",
+   "notes": "Bank-owned auction. Bed/bath/sqft not published in the crawl — check Auction.com for the opening floor before valuing the spread. Zillow page crawled Dec 26.",
    "flags": [
     "Opening bid not published",
     "Crawl Dec 26"
@@ -5781,7 +5782,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$3K price drop",
-   "notes": "$52/sqft \u2014 biggest Duncan house per dollar on the Dec 30 live page; freshly updated porch per listing.",
+   "notes": "$52/sqft — biggest Duncan house per dollar on the Dec 30 live page; freshly updated porch per listing.",
    "flags": [],
    "sweep": 17
   },
@@ -5803,7 +5804,7 @@
    "url": "https://www.homes.com/duncan-ok/under-100k/",
    "dom": null,
    "deadline": null,
-   "notes": "Contract for Deed or Rent to Own option per listing \u2014 seller-financing angle is the signal, terms not stated. Bonus room, hardwood throughout, fenced backyard, carport.",
+   "notes": "Contract for Deed or Rent to Own option per listing — seller-financing angle is the signal, terms not stated. Bonus room, hardwood throughout, fenced backyard, carport.",
    "flags": [
     "Seller financing offered"
    ],
@@ -5828,7 +5829,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$13K price drop",
-   "notes": "$87/sqft after the drop ($99,900 \u2192 $94,900 on the Dec 31 live page; $13K cumulative). Updated bathroom and kitchen storage, 1-car attached garage, central Duncan. Price drop is the only signal \u2014 verify condition.",
+   "notes": "$87/sqft after the drop ($99,900 → $94,900 on the Dec 31 live page; $13K cumulative). Updated bathroom and kitchen storage, 1-car attached garage, central Duncan. Price drop is the only signal — verify condition.",
    "flags": [],
    "sweep": 17
   },
@@ -5851,7 +5852,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$38K price drop",
-   "notes": "$27/sqft after a $38K cumulative price drop \u2014 biggest cut this sweep. 'Investor Special\u2026 fix-and-flip or long-term rental\u2026 Sold as-is.' Generous lot.",
+   "notes": "$27/sqft after a $38K cumulative price drop — biggest cut this sweep. 'Investor Special… fix-and-flip or long-term rental… Sold as-is.' Generous lot.",
    "flags": [
     "As-is",
     "Investor special"
@@ -5877,7 +5878,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$2K price drop",
-   "notes": "Two houses for $47,500: front 2bd/2ba home with a long-term month-to-month tenant, plus a second 2bd/1ba home at the back selling with it. Third property in the package with tracked 2411 SW C Ave and 2713 SW I Ave (package text in those listings says '2713 SW C' \u2014 verify package addresses).",
+   "notes": "Two houses for $47,500: front 2bd/2ba home with a long-term month-to-month tenant, plus a second 2bd/1ba home at the back selling with it. Third property in the package with tracked 2411 SW C Ave and 2713 SW I Ave (package text in those listings says '2713 SW C' — verify package addresses).",
    "flags": [
     "Tenant-occupied",
     "Package deal"
@@ -5929,7 +5930,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$20K price drop",
-   "notes": "$20K cumulative price drop. Leased at $300/mo to an established tenant; 0.17-acre lot pitched as ready for new construction \u2014 land/teardown math.",
+   "notes": "$20K cumulative price drop. Leased at $300/mo to an established tenant; 0.17-acre lot pitched as ready for new construction — land/teardown math.",
    "flags": [
     "Tenant-occupied"
    ],
@@ -5954,7 +5955,7 @@
    "dom": null,
    "deadline": null,
    "priceDrop": "$5K price drop",
-   "notes": "$29/sqft \u2014 biggest Wichita Falls house per dollar this sweep. 'Great investment property, will need some repairs and TLC.'",
+   "notes": "$29/sqft — biggest Wichita Falls house per dollar this sweep. 'Great investment property, will need some repairs and TLC.'",
    "flags": [
     "Needs repairs"
    ],
@@ -6050,7 +6051,7 @@
    "url": "https://www.homes.com/wichita-falls-tx/under-100k/p2/",
    "dom": null,
    "deadline": null,
-   "notes": "Investor special in Floral Heights, sold as-is together with the adjoining vacant corner lot at 1201 Taylor \u2014 two lots, one package; the extra lot is the spread.",
+   "notes": "Investor special in Floral Heights, sold as-is together with the adjoining vacant corner lot at 1201 Taylor — two lots, one package; the extra lot is the spread.",
    "flags": [
     "As-is",
     "Extra lot included"
@@ -6098,7 +6099,7 @@
    "url": "https://www.homes.com/duncan-ok/under-100k/",
    "dom": null,
    "deadline": null,
-   "notes": "$46/sqft vs the $138 average $/sqft Homes.com reports for Duncan on the same live page. Recently updated flooring and paint. No price drop or distress wording \u2014 signal is price per sqft only, verify condition.",
+   "notes": "$46/sqft vs the $138 average $/sqft Homes.com reports for Duncan on the same live page. Recently updated flooring and paint. No price drop or distress wording — signal is price per sqft only, verify condition.",
    "flags": [],
    "sweep": 18
   },
@@ -6110,7 +6111,7 @@
    "price": null,
    "priceLabel": "Opening bid not published",
    "value": 222100,
-   "valueLabel": "Zestimate $222,100 (range $207\u2013235k); Rent Zestimate $1,579/mo",
+   "valueLabel": "Zestimate $222,100 (range $207–235k); Rent Zestimate $1,579/mo",
    "beds": null,
    "baths": null,
    "sqft": null,
@@ -6120,12 +6121,1317 @@
    "url": "https://www.zillow.com/homedetails/13028-Maple-Leaf-Dr-Oklahoma-City-OK-73170/21748704_zpid/",
    "dom": "Listed Dec 7, 2026",
    "deadline": null,
-   "notes": "Bank-owned auction. Zillow page crawled ~Dec 17 and last checked Dec 17 \u2014 verify the auction is still open before valuing the spread.",
+   "notes": "Bank-owned auction. Zillow page crawled ~Dec 17 and last checked Dec 17 — verify the auction is still open before valuing the spread.",
    "flags": [
     "Opening bid not published",
     "Stale crawl (~Dec 17)"
    ],
    "sweep": 18
+  },
+  {
+   "id": "kingsbury-1711-lawton",
+   "address": "1711 NW Kingsbury Ave",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 60000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$37/sqft (total)",
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1630,
+   "yearBuilt": null,
+   "type": "Triplex",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Value-add triplex: detached 2bd rear house (Unit C) occupied at $625/mo; front duplex (Units A & B) vacant and needs full renovation (siding, electrical, interior). Listing projects $1,700–1,825/mo total rent after renovation.",
+   "flags": [
+    "Value-add rental",
+    "Projected $1,700–1,825/mo after reno"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "taylor-1710-lawton",
+   "address": "1710 NW Taylor Ave",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 15000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$15/sqft",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1000,
+   "yearBuilt": null,
+   "type": "Manufactured home",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Mobile home sold AS-IS, vacant with contents removed; treed lot pitched as a new-home site or update the mobile.",
+   "flags": [
+    "AS-IS"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "sw-j-1211-lawton",
+   "address": "1211 SW J Ave",
+   "city": "Lawton, OK 73501",
+   "area": "lawton",
+   "price": 45000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$56/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 800,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$15K price drop. Listing text still says 'UPDATED HOME FOR JUST $60,000' and pitches it as an investment opportunity — text lags the price; verify condition.",
+   "flags": [
+    "$15K price drop",
+    "Listing text lags price"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "spruce-215-duncan",
+   "address": "215 E Spruce Ave",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 23900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$27/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 891,
+   "yearBuilt": 1947,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "0.13-ac corner lot; 'needs repairs and updating and is ready for a renovation.'",
+   "flags": [],
+   "sweep": 19
+  },
+  {
+   "id": "elizabeth-1607-wf",
+   "address": "1607 Elizabeth Ave",
+   "city": "Wichita Falls, TX 76301",
+   "area": "ntx",
+   "price": 15000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$16/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 936,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$3K price drop. Renovation project in Southland; prior listing reported structural and roof damage; 360-sqft detached garage on ~8,999-sqft lot.",
+   "flags": [
+    "$3K price drop",
+    "Structural/roof damage reported"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "harrison-1316-wf",
+   "address": "1316 Harrison St",
+   "city": "Wichita Falls, TX 76309",
+   "area": "ntx",
+   "price": 56500,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$35/sqft",
+   "beds": 4,
+   "baths": 1.5,
+   "sqft": 1610,
+   "yearBuilt": null,
+   "type": "House (pre-foreclosure)",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Listed Pre-Foreclosure. 'Fantastic investment opportunity' per listing; multiple living areas, fenced yard.",
+   "flags": [
+    "Pre-foreclosure"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "lebanon-2812-wf",
+   "address": "2812 Lebanon Rd",
+   "city": "Wichita Falls, TX 76309",
+   "area": "ntx",
+   "price": 56000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$56/sqft",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1008,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$14K price drop. 0.172-ac lot, functional layout to personalize.",
+   "flags": [
+    "$14K price drop"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "n-7th-1208-wf",
+   "address": "1208 N 7th St",
+   "city": "Wichita Falls, TX 76306",
+   "area": "ntx",
+   "price": 28900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$47/sqft",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 621,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/1208-n-7th-st-wichita-falls-tx/h1gb509y0wwve/",
+   "dom": null,
+   "deadline": null,
+   "notes": "'FIXER UPPER! … Despite needing extensive work' — good-sized lot; renovate or build off the property.",
+   "flags": [
+    "Fixer upper"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "tulsa-811-wf",
+   "address": "811 Tulsa St",
+   "city": "Wichita Falls, TX 76301",
+   "area": "ntx",
+   "price": 31349,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$26/sqft",
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1208,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/811-tulsa-st-wichita-falls-tx/7fdry3tjt6b0p/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Near Williams Park/downtown. Live listing text is a neighborhood pitch with no condition detail — the signal is $26/sqft for a 3bd/2ba; verify condition.",
+   "flags": [
+    "$26/sqft",
+    "Condition not stated in listing"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "buchanan-2208-wf",
+   "address": "2208 Buchanan St",
+   "city": "Wichita Falls, TX 76309",
+   "area": "ntx",
+   "price": 55000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$53/sqft",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1029,
+   "yearBuilt": null,
+   "type": "House + apartment",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$4K price drop. 'INVESTOR SPECIAL!!!' Metal roof, new central H/A, new storm windows; main house plus back apartment, both 'in pretty rough shape'; all offers welcome.",
+   "flags": [
+    "$4K price drop",
+    "Investor special"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "n-3rd-1316-wf",
+   "address": "1316 N 3rd St",
+   "city": "Wichita Falls, TX 76306",
+   "area": "ntx",
+   "price": 75000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "House + apartment",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/1316-n-3rd-st-wichita-falls-tx/pnngwbzehpy5b/",
+   "dom": null,
+   "deadline": null,
+   "notes": "3 units total: 2bd/1ba house plus a 2-story back apartment (1bd with kitchen/living/bath each floor); back apartment needs work. Rental play.",
+   "flags": [
+    "3 units",
+    "Rental"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "garfield-2210-wf",
+   "address": "2210 Garfield St",
+   "city": "Wichita Falls, TX 76309",
+   "area": "ntx",
+   "price": 71550,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$62/sqft",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1162,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/2210-garfield-st-wichita-falls-tx/5yel9meg400bp/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$8K price drop. Sold AS-IS; tenant occupied until September 2027; new carpet and roof installed September 2025.",
+   "flags": [
+    "$8K price drop",
+    "AS-IS",
+    "Tenant till Sep 2027"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "dearborn-1701-lawton",
+   "address": "1701 NW Dearborn Ave",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": null,
+   "priceLabel": "Opening bid not published",
+   "value": 63444,
+   "valueLabel": "Tax assessed $63,444; Rent Zestimate $1,120/mo",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1189,
+   "yearBuilt": 1944,
+   "type": "House (foreclosure auction)",
+   "source": "Auction.com via Zillow",
+   "url": "https://www.zillow.com/homedetails/1701-NW-Dearborn-Ave-Lawton-OK-73507/49482137_zpid/",
+   "dom": "Listed Dec 22, 2026",
+   "deadline": null,
+   "notes": "Judicial foreclosure (Lis Pendens 5/26/2026) on an 8,276-sqft lot. Zillow page crawled Jan 1, 2027 (same day) — check Auction.com for the opening floor before valuing.",
+   "flags": [
+    "Opening bid not published",
+    "Foreclosure"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "euclid-1628-okc",
+   "address": "1628 NE Euclid St",
+   "city": "Oklahoma City, OK 73117",
+   "area": "okc",
+   "price": 40000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$53/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 756,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/1628-ne-euclid-st-oklahoma-city-ok/tktc66ws1lb3g/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$16K price drop. Brick home; interior needs extensive repairs/renovation — 'blank canvas for investors, contractors.'",
+   "flags": [
+    "$16K price drop"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "thomas-2923-okc",
+   "address": "2923 Thomas Place",
+   "city": "Oklahoma City, OK 73107",
+   "area": "okc",
+   "price": 52900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$86/sqft",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 615,
+   "yearBuilt": null,
+   "type": "House (pre-foreclosure)",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Listed Pre-Foreclosure / AUCTION, sold AS-IS; buyers to inspect before bidding.",
+   "flags": [
+    "Pre-foreclosure",
+    "Auction",
+    "AS-IS"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "se-15th-3628-okc",
+   "address": "3628 SE 15th St",
+   "city": "Oklahoma City, OK 73115",
+   "area": "okc",
+   "price": 62000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$56/sqft",
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 1106,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "'Excellent investment opportunity! This Home is to be Sold AS-IS.'",
+   "flags": [
+    "AS-IS",
+    "Investment"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "kittyhawk-323-okc",
+   "address": "323 E Kittyhawk Dr",
+   "city": "Oklahoma City, OK 73110",
+   "area": "okc",
+   "price": 60000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$64/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 934,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/p3/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Midwest City investor opportunity 'ready for a complete transformation' / full renovation.",
+   "flags": [
+    "Investor"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "sw-41st-2205-okc",
+   "address": "2205 SW 41st St",
+   "city": "Oklahoma City, OK 73119",
+   "area": "okc",
+   "price": 89700,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$75/sqft",
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1196,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/p3/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$30K price drop. Renovation pitch — 'anyone who isn't afraid of a little missing drywall'; cash-flow/investment angle.",
+   "flags": [
+    "$30K price drop"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "hardin-2200-okc",
+   "address": "2200 Hardin Dr",
+   "city": "Oklahoma City, OK 73111",
+   "area": "okc",
+   "price": 79000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$72/sqft",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1091,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/2200-hardin-dr-oklahoma-city-ok/g1efnsq4syflk/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$11K price drop. 'INVESTOR SPECIAL OR GREAT OPPORTUNITY TO MAKE IT YOUR OWN!'",
+   "flags": [
+    "$11K price drop",
+    "Investor special"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "nw-18th-3525-okc",
+   "address": "3525 NW 18th St",
+   "city": "Oklahoma City, OK 73107",
+   "area": "okc",
+   "price": 90000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$81/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1106,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/houses-for-sale/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$20K price drop. Linwood Place; 'bring your contractor… priced for the buyer willing to write it.'",
+   "flags": [
+    "$20K price drop"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "nw-38th-2223-okc",
+   "address": "2223 NW 38th St",
+   "city": "Oklahoma City, OK 73112",
+   "area": "okc",
+   "price": 90500,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$74/sqft",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1224,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$9K price drop. 'INVESTORS, RENOVATORS AND HOUSE FLIPPERS… Sold AS-IS, WHERE-IS, no repairs/warranties/concessions.'",
+   "flags": [
+    "$9K price drop",
+    "AS-IS"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "sw-61st-1136-okc",
+   "address": "1136 SW 61st St",
+   "city": "Oklahoma City, OK 73139",
+   "area": "okc",
+   "price": 95000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$48/sqft",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1986,
+   "yearBuilt": null,
+   "type": "House (fire-damaged)",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "Burnout home pitched as a 'substantial redevelopment project' / blank slate for investors.",
+   "flags": [
+    "Burnout",
+    "Redevelopment"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "sheppard-3411-wf",
+   "address": "3411 Sheppard Access Rd",
+   "city": "Wichita Falls, TX 76306",
+   "area": "ntx",
+   "price": 99900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$20,471/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Commercial land",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/3411-sheppard-access-rd-wichita-falls-tx/f3gw6g3svh8cd/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$75K price drop. 4.88 ac mostly cleared with electricity, high-visibility near Sheppard AFB (Burkburnett Rd + Sheppard Access Rd frontage) — retail/storage/industrial potential.",
+   "flags": [
+    "$75K price drop",
+    "Commercial"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "smith-2013-lawton",
+   "address": "2013 NW Smith Ave",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 72000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Commercial land",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$8K price drop. Commercial corner lot at Sheridan & Smith (traffic light), pitched build-to-suit.",
+   "flags": [
+    "$8K price drop",
+    "Commercial corner"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "springdale-3707-ardmore",
+   "address": "3707 Springdale Rd",
+   "city": "Ardmore, OK 73401",
+   "area": "okc",
+   "price": 89500,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$79/sqft",
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1132,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/ardmore-ok/under-100k/p2/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$46K price drop. Dickson School District; pitched to investors or buyers taking on a renovation project.",
+   "flags": [
+    "$46K price drop"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "osage-0-ardmore",
+   "address": "0 Osage St",
+   "city": "Ardmore, OK 73401",
+   "area": "okc",
+   "price": 24900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$16,169/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "Homes.com",
+   "url": "https://www.homes.com/property/0-osage-st-ardmore-ok-unit-2635961/sjbbfll42t8ly/",
+   "dom": null,
+   "deadline": null,
+   "notes": "$10K price drop. 1.54 ac cleared with pond (~165×408 ft), minutes from downtown; accessed via driveway off 12th Ave NW (no direct Osage St access).",
+   "flags": [
+    "$10K price drop"
+   ],
+   "sweep": 19
+  },
+  {
+   "id": "lawton-1810",
+   "address": "1810 NW Lawton Ave",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 74000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$13K price drop shown on listing",
+   "beds": 3,
+   "baths": 1,
+   "sqft": 900,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Owner remodeled 2024 (flooring, kitchen, bath, roof, cold water line); zoned C5 — office/multi-family/industrial use per listing.",
+   "flags": [
+    "$13K price drop"
+   ]
+  },
+  {
+   "id": "lawton-2606-17th",
+   "address": "2606 NW 17th St",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 115000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$5K price drop shown on listing",
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1814,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/lawton-heights-neighborhood/houses-for-sale/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Partial flooring replacement done. $63/sqft — biggest Lawton house per dollar this sweep.",
+   "flags": [
+    "$5K price drop"
+   ]
+  },
+  {
+   "id": "altus-712-lark",
+   "address": "712 W Lark Street",
+   "city": "Altus, OK 73521",
+   "area": "lawton",
+   "price": 75000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 1506,
+   "yearBuilt": 1970,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.ebby.com/realestate/details/91418116/712-w-lark-street-altus-ok-73521",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Fixer upper with tons of potential. $50/sqft. Detail page crawled ~2 hours before sweep — verify still active.",
+   "flags": [
+    "Fixer",
+    "Verify active"
+   ]
+  },
+  {
+   "id": "duncan-317-22nd",
+   "address": "317 N 22nd St",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 69900,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 912,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Fresh interior paint, newer vinyl windows, fenced yard, cellar; between grade school and high school.",
+   "flags": []
+  },
+  {
+   "id": "duncan-255-walnut",
+   "address": "255 W Walnut Ave",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 75000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 2,
+   "baths": 1.5,
+   "sqft": 1328,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Bonus room convertible to 3rd bedroom; 12x18 electrified shop, storm shelter, carport. $56/sqft.",
+   "flags": []
+  },
+  {
+   "id": "duncan-plato-17",
+   "address": "1108 W Plato Rd Unit 17",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 70000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$5K price drop shown on listing",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 608,
+   "yearBuilt": null,
+   "type": "Condo",
+   "source": "MLS",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Country Club Condos, refreshed kitchen, move-in ready.",
+   "flags": [
+    "$5K price drop"
+   ]
+  },
+  {
+   "id": "duncan-plato-15",
+   "address": "1108 W Plato Rd Unit 15",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 77000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$5K price drop shown on listing",
+   "beds": 1,
+   "baths": 1,
+   "sqft": 608,
+   "yearBuilt": null,
+   "type": "Condo",
+   "source": "MLS",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Country Club Condos corner unit, no neighbor to the west, remodeled.",
+   "flags": [
+    "$5K price drop"
+   ]
+  },
+  {
+   "id": "duncan-whispering-123",
+   "address": "123 Whispering Hills Dr",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 72000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$9,863/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land (7.3 acres)",
+   "source": "MLS",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Originally platted for residential development, 3 water hydrants on site.",
+   "flags": []
+  },
+  {
+   "id": "duncan-2810-rd",
+   "address": "177025 N 2810 Rd",
+   "city": "Duncan, OK 73533",
+   "area": "lawton",
+   "price": 35000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$5K price drop; $17,500/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land (2 acres)",
+   "source": "MLS",
+   "url": "https://www.homes.com/duncan-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Big pecan trees, woven fence all around, just off Fuller Rd.",
+   "flags": [
+    "$5K price drop"
+   ]
+  },
+  {
+   "id": "lawton-apache-585",
+   "address": "585 NW Apache Dr",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 40000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 33105,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Mountain Village lot, partially cleared, Medicine Creek access, Mt. Sheridan views.",
+   "flags": []
+  },
+  {
+   "id": "lawton-shelter-3130",
+   "address": "3130 NE Shelter Creek Dr",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 50000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Secluded Shelter Creek lot, MacArthur school district; multiple lots offered by same seller.",
+   "flags": []
+  },
+  {
+   "id": "lawton-shelter-3148",
+   "address": "3148 NE Shelter Creek Dr",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 45000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Secluded Shelter Creek lot, MacArthur school district; multiple lots offered by same seller.",
+   "flags": []
+  },
+  {
+   "id": "lawton-shelter-3138",
+   "address": "3138 NE Shelter Creek Dr",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 55000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Secluded Shelter Creek lot, MacArthur school district; multiple lots offered by same seller.",
+   "flags": []
+  },
+  {
+   "id": "lawton-brentwood-3320",
+   "address": "3320 NE Brentwood Dr",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 45000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Secluded Brentwood lot, MacArthur school district; multiple lots offered by same seller.",
+   "flags": []
+  },
+  {
+   "id": "lawton-brentwood-3308",
+   "address": "3308 NE Brentwood Cir",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 45000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Secluded Brentwood lot, MacArthur school district; multiple lots offered by same seller.",
+   "flags": []
+  },
+  {
+   "id": "lawton-mountain-ridge-230",
+   "address": "230 Mountain Ridge Place",
+   "city": "Lawton, OK 73507",
+   "area": "lawton",
+   "price": 50000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/lawton-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Elgin school district, 10 min to Lawton / 5 min to Ft. Sill / 5 min to Medicine Park.",
+   "flags": []
+  },
+  {
+   "id": "okc-cherry-1925",
+   "address": "1925 N Cherry Ave",
+   "city": "Oklahoma City, OK 73121",
+   "area": "okc",
+   "price": 79000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 800,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Newly renovated (paint, flooring), clean/move-in ready.",
+   "flags": []
+  },
+  {
+   "id": "okc-grand-234",
+   "address": "234 SE Grand Blvd",
+   "city": "Oklahoma City, OK 73129",
+   "area": "okc",
+   "price": 31000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 7000,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Infill lot near downtown OKC; owner financing available. Buyer verifies schools/zoning.",
+   "flags": [
+    "Owner financing"
+   ]
+  },
+  {
+   "id": "okc-sw8-1923",
+   "address": "1923 SW 8th St",
+   "city": "Oklahoma City, OK 73108",
+   "area": "okc",
+   "price": 35000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 7000,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Historic Stockyards 50x140 lot backing to the river, old-growth pecans; adjoining lot available as package.",
+   "flags": []
+  },
+  {
+   "id": "okc-sw8-1919",
+   "address": "1919 SW 8th St",
+   "city": "Oklahoma City, OK 73108",
+   "area": "okc",
+   "price": 52500,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 10497,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Historic Stockyards 75x140 lot backing to the river; adjoining lot available as package (pairs with 1923 SW 8th).",
+   "flags": []
+  },
+  {
+   "id": "okc-hill-943",
+   "address": "943 E Hill St",
+   "city": "Oklahoma City, OK 73105",
+   "area": "okc",
+   "price": 30000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 8881,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Lot near medical area/downtown/highways, several projects underway nearby.",
+   "flags": []
+  },
+  {
+   "id": "okc-se43-801",
+   "address": "801 SE 43rd St",
+   "city": "Oklahoma City, OK 73129",
+   "area": "okc",
+   "price": 34000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 6699,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Kessler's Subdivision corner lot; owner financing available.",
+   "flags": [
+    "Owner financing"
+   ]
+  },
+  {
+   "id": "okc-se19-821",
+   "address": "821 SE 19th St",
+   "city": "Oklahoma City, OK 73129",
+   "area": "okc",
+   "price": 35500,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 7000,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Central OKC infill lot; owner financing available.",
+   "flags": [
+    "Owner financing"
+   ]
+  },
+  {
+   "id": "okc-se13-604",
+   "address": "604 SE 13th St",
+   "city": "Oklahoma City, OK 73129",
+   "area": "okc",
+   "price": 35000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 6751,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/oklahoma-city-ok/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Shidler-Wheeler infill lot; owner financing available.",
+   "flags": [
+    "Owner financing"
+   ]
+  },
+  {
+   "id": "wf-fulton-1407",
+   "address": "1407 Fulton St",
+   "city": "Wichita Falls, TX 76309",
+   "area": "ntx",
+   "price": 82000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1008,
+   "yearBuilt": null,
+   "type": "House",
+   "source": "MLS",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Bonus room; primary bedroom with private exterior entrance.",
+   "flags": []
+  },
+  {
+   "id": "wf-friberg-lot3",
+   "address": "0 Friberg Church Rd Unit LOT 3",
+   "city": "Wichita Falls, TX 76305",
+   "area": "ntx",
+   "price": 40000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$18,605/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land (2.15 acres)",
+   "source": "MLS",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Country feel near city amenities; water/electric access, deed restrictions apply.",
+   "flags": [
+    "Deed restrictions"
+   ]
+  },
+  {
+   "id": "wf-friberg-lot4",
+   "address": "0 Friberg Church Rd Unit LOT 4",
+   "city": "Wichita Falls, TX 76305",
+   "area": "ntx",
+   "price": 40000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$18,605/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land (2.15 acres)",
+   "source": "MLS",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Country feel near city amenities; water/electric access, deed restrictions apply.",
+   "flags": [
+    "Deed restrictions"
+   ]
+  },
+  {
+   "id": "wf-pecanway-2028",
+   "address": "2028 Pecanway Dr",
+   "city": "Wichita Falls, TX 76305",
+   "area": "ntx",
+   "price": 25000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": null,
+   "beds": null,
+   "baths": null,
+   "sqft": 34848,
+   "yearBuilt": null,
+   "type": "Land",
+   "source": "MLS",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "~0.8 acre lot with ~400 sqft concrete slab included.",
+   "flags": []
+  },
+  {
+   "id": "wf-clay-county-10ac",
+   "address": "Clay County",
+   "city": "Wichita Falls, TX 76305",
+   "area": "ntx",
+   "price": 98000,
+   "priceLabel": "Ask",
+   "value": null,
+   "valueLabel": "$9,800/acre",
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "yearBuilt": null,
+   "type": "Land (10 acres)",
+   "source": "MLS",
+   "url": "https://www.homes.com/wichita-falls-tx/under-100k/",
+   "dom": null,
+   "deadline": null,
+   "sweep": 20,
+   "notes": "Owner financing 5% down, easy approval, no banks. Private access easement, electricity at road. Listing shows only 'Clay County' — pull exact parcel before valuing.",
+   "flags": [
+    "Owner financing",
+    "Verify parcel location"
+   ]
   }
  ]
 }
